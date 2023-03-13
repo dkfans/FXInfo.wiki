@@ -6542,14 +6542,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>valuables/gold_sack_fp</td>
 		<td>anim0933.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0933.gif"></td>
-		<td></td>
+		<td>Unused in original, but used in Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>933</td>
 		<td>valuables/gold_sack_tp</td>
 		<td>anim0934.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0934.gif"></td>
-		<td></td>
+		<td>Unused in original, but used in Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>934</td>
