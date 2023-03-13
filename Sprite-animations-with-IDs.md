@@ -1257,14 +1257,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_avatar/lairsleep_tp</td>
 		<td>anim0178.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0178.gif"></td>
-		<td></td>
+		<td>Same as complain.</td>
 	</tr>
 	<tr>
 		<td>178</td>
 		<td>creatures/creature_avatar/slapped_fp</td>
 		<td>anim0179.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0179.gif"></td>
-		<td></td>
+		<td>Same as complain.</td>
 	</tr>
 	<tr>
 		<td>179</td>
@@ -1278,14 +1278,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_avatar/eatchicken_fp</td>
 		<td>anim0181.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0181.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>181</td>
 		<td>creatures/creature_avatar/eatchicken_tp</td>
 		<td>anim0182.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0182.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>182</td>
@@ -1432,14 +1432,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_orc/eatchicken_fp</td>
 		<td>anim0203.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0203.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>203</td>
 		<td>creatures/creature_orc/eatchicken_tp</td>
 		<td>anim0204.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0204.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>204</td>
@@ -1586,14 +1586,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_monk/eatchicken_fp</td>
 		<td>anim0225.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0225.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>225</td>
 		<td>creatures/creature_monk/eatchicken_tp</td>
 		<td>anim0226.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0226.gif"></td>
-		<td></td>
+		<td>Same as celebrate.</td>
 	</tr>
 	<tr>
 		<td>226</td>
@@ -1656,14 +1656,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_knight/complain_fp</td>
 		<td>anim0235.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0235.gif"></td>
-		<td></td>
+		<td>Combined with dying for extended death animation.</td>
 	</tr>
 	<tr>
 		<td>235</td>
 		<td>creatures/creature_knight/complain_tp</td>
 		<td>anim0236.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0236.gif"></td>
-		<td></td>
+		<td>Combined with dying for extended death animation.</td>
 	</tr>
 	<tr>
 		<td>236</td>
@@ -1922,14 +1922,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_fairy/stand_fp</td>
 		<td>anim0273.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0273.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>273</td>
 		<td>creatures/creature_fairy/stand_tp</td>
 		<td>anim0274.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0274.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>274</td>
@@ -2342,14 +2342,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_witch/slapped_fp</td>
 		<td>anim0333.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0333.gif"></td>
-		<td></td>
+		<td>Same as stand.</td>
 	</tr>
 	<tr>
 		<td>333</td>
 		<td>creatures/creature_witch/slapped_tp</td>
 		<td>anim0334.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0334.gif"></td>
-		<td></td>
+		<td>Same as stand.</td>
 	</tr>
 	<tr>
 		<td>334</td>
@@ -3308,28 +3308,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_ghost/stand_fp</td>
 		<td>anim0471.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0471.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>471</td>
 		<td>creatures/creature_ghost/stand_tp</td>
 		<td>anim0472.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0472.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>472</td>
 		<td>creatures/creature_ghost/attack_fp</td>
 		<td>anim0473.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0473.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>473</td>
 		<td>creatures/creature_ghost/attack_tp</td>
 		<td>anim0474.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0474.gif"></td>
-		<td></td>
+		<td>Same as walk.</td>
 	</tr>
 	<tr>
 		<td>474</td>
@@ -3420,14 +3420,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_ghost/slapped_fp</td>
 		<td>anim0487.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0487.gif"></td>
-		<td></td>
+		<td>Same as complain.</td>
 	</tr>
 	<tr>
 		<td>487</td>
 		<td>creatures/creature_ghost/slapped_tp</td>
 		<td>anim0488.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0488.gif"></td>
-		<td></td>
+		<td>Same as complain.</td>
 	</tr>
 	<tr>
 		<td>488</td>
@@ -5695,7 +5695,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>placefiller/placefiller2_tp</td>
 		<td>anim0812.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0812.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>812</td>
@@ -6367,7 +6367,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_dust/purplestars</td>
 		<td>anim0908.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0908.gif"></td>
-		<td>Unused?</td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>908</td>
