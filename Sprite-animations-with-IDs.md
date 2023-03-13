@@ -508,28 +508,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_ghost/complain_unused_fp</td>
 		<td>anim0071.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0071.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>71</td>
 		<td>creatures/creature_ghost/complain_unused_tp</td>
 		<td>anim0072.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0072.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>72</td>
 		<td>creatures/creature_hound/complain_unused_fp</td>
 		<td>anim0073.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0073.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>73</td>
 		<td>creatures/creature_hound/complain_unused_tp</td>
 		<td>anim0074.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0074.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>74</td>
@@ -676,14 +676,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_horny/complain_unused_fp</td>
 		<td>anim0095.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0095.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>95</td>
 		<td>creatures/creature_horny/complain_unused_tp</td>
 		<td>anim0096.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0096.gif"></td>
-		<td></td>
+		<td>Unused. Duplicate.</td>
 	</tr>
 	<tr>
 		<td>96</td>
@@ -830,7 +830,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sparks_white</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>117</td>
@@ -844,14 +844,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sparks_blue</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>119</td>
 		<td>magic_fogs/sparks_green</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>120</td>
@@ -5475,7 +5475,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 	</tr>
 	<tr>
 		<td>780</td>
-		<td>other/spike</td>
+		<td>other/gold_coin</td>
 		<td>anim0781.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0781.gif"></td>
 		<td></td>
@@ -5597,21 +5597,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/temple_spangle</td>
 		<td>anim0798.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0798.gif"></td>
-		<td></td>
+		<td>Image is offset to the left so does not align properly.<br>This may be corrected in the future.</td>
 	</tr>
 	<tr>
 		<td>798</td>
 		<td>magic_fogs/heartflame_yellow</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>799</td>
 		<td>magic_fogs/heartflame_green</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>800</td>
@@ -5625,14 +5625,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/heartflame_blue</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>802</td>
 		<td>magic_fogs/healing_heart_effect</td>
 		<td>anim0803.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0803.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>803</td>
@@ -5688,7 +5688,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>traps_doors/spinningkey_2</td>
 		<td>anim0810_0811_0818.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0810_0811_0818.gif"></td>
-		<td></td>
+		<td>Seems to be a duplicate.</td>
 	</tr>
 	<tr>
 		<td>811</td>
@@ -5702,49 +5702,49 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>placefiller/placefiller2_fp</td>
 		<td>anim0813.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0813.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>813</td>
 		<td>placefiller/placefiller3_tp</td>
 		<td>anim0814.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0814.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>814</td>
 		<td>placefiller/placefiller3_fp</td>
 		<td>anim0815.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0815.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>815</td>
 		<td>placefiller/placefiller4_tp</td>
 		<td>anim0816.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0816.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>816</td>
 		<td>placefiller/placefiller4_fp</td>
 		<td>anim0817.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0817.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>817</td>
 		<td>traps_doors/spinningkey_3</td>
 		<td>anim0810_0811_0818.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0810_0811_0818.gif"></td>
-		<td></td>
+		<td>Seems to be a duplicate.</td>
 	</tr>
 	<tr>
 		<td>818</td>
 		<td>placefiller/placefiller5_fp</td>
 		<td>anim0819.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0819.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>819</td>
@@ -5779,14 +5779,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/glow_effect</td>
 		<td>anim0824.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0824.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>824</td>
 		<td>magic_fogs/glow_shrink</td>
 		<td>anim0825.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0825.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>825</td>
@@ -5863,7 +5863,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>fire/fire_pillar</td>
 		<td>anim0836.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0836.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>836</td>
@@ -5898,28 +5898,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>traps_doors/trapbutton_off_fp</td>
 		<td>anim0841.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0841.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>841</td>
 		<td>traps_doors/trapbutton_on_fp</td>
 		<td>anim0842.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0842.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>842</td>
 		<td>traps_doors/trapbutton_off_tp</td>
 		<td>anim0843-0844.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0843-0844.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>843</td>
 		<td>traps_doors/trapbutton_on_tp</td>
 		<td>anim0843-0844.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0843-0844.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>844</td>
@@ -5968,7 +5968,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_protect</td>
 		<td>anim0851.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0851.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>851</td>
@@ -5982,14 +5982,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sight_sparkle_yellow</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>853</td>
 		<td>magic_fogs/sight_sparkle_green</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>854</td>
@@ -6003,21 +6003,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sight_sparkle_blue</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>856</td>
 		<td>magic_fogs/createimp_spangle_yellow</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>857</td>
 		<td>magic_fogs/createimp_spangle_green</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>858</td>
@@ -6031,14 +6031,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/createimp_spangle_blue</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>860</td>
 		<td>magic_fogs/createimp_spangle_white</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>861</td>
@@ -6059,14 +6059,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/roomflame_yellow</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>864</td>
 		<td>magic_fogs/roomflame_green</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>865</td>
@@ -6080,7 +6080,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/roomflame_blue</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>867</td>
@@ -6339,14 +6339,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>crucials/heartspin_fp</td>
 		<td>anim0904.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0904.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>904</td>
 		<td>crucials/heartspin_tp</td>
 		<td>anim0905.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0905.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>905</td>
@@ -6367,7 +6367,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_dust/purplestars</td>
 		<td>anim0908.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0908.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>908</td>
@@ -6430,21 +6430,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_teleport</td>
 		<td>anim0917.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0917.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>917</td>
 		<td>magic_shine/magic_shine_glow</td>
 		<td>anim0918.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0918.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>918</td>
 		<td>magic_shine/magic_shine_rebound</td>
 		<td>anim0919.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0919.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>919</td>
@@ -6458,7 +6458,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>cloud/cloud_red</td>
 		<td>anim0921.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0921.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>921</td>
@@ -6696,56 +6696,56 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>statues/statue_placeholder3_fp</td>
 		<td>anim0955.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0955.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>955</td>
 		<td>statues/statue_placeholder3_tp</td>
 		<td>anim0956.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0956.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>956</td>
 		<td>statues/statue_placeholder4_fp</td>
 		<td>anim0957.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0957.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>957</td>
 		<td>statues/statue_placeholder4_tp</td>
 		<td>anim0958.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0958.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>958</td>
 		<td>statues/statue_placeholder5_fp</td>
 		<td>anim0959.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0959.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>959</td>
 		<td>statues/statue_placeholder5_tp</td>
 		<td>anim0960.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0960.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>960</td>
 		<td>statues/statue_placeholder6_fp</td>
 		<td>anim0961.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0961.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>961</td>
 		<td>statues/statue_placeholder6_tp</td>
 		<td>anim0962.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0962.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>962</td>
@@ -6766,28 +6766,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_lightning1</td>
 		<td>anim0965.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0965.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>965</td>
 		<td>magic_shine/magic_shine_lightning2</td>
 		<td>anim0966.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0966.gif"></td>
-		<td></td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>966</td>
 		<td>magic_fogs/claimpuff_yellow</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>967</td>
 		<td>magic_fogs/claimpuff_green</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>968</td>
@@ -6801,56 +6801,56 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/claimpuff_blue</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>970</td>
 		<td>fire/flame1</td>
 		<td>anim0971.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0971.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>971</td>
 		<td>placefiller/placeholder_e1</td>
 		<td>anim0972-0974.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0972-0974.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>972</td>
 		<td>placefiller/placeholder_e2</td>
 		<td>anim0972-0974.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0972-0974.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>973</td>
 		<td>placefiller/placeholder_e3</td>
 		<td>anim0972-0974.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0972-0974.gif"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>974</td>
 		<td>fire/flame2</td>
 		<td>anim0975.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0975.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>975</td>
 		<td>fire/flame3</td>
 		<td>anim0976.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0976.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>976</td>
 		<td>fire/flame4</td>
 		<td>anim0977.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0977.gif"></td>
-		<td></td>
+		<td>Unused?</td>
 	</tr>
 	<tr>
 		<td>977</td>
