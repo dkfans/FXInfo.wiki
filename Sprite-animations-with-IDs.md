@@ -508,28 +508,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_ghost/complain_unused_fp</td>
 		<td>anim0071.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0071.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>71</td>
 		<td>creatures/creature_ghost/complain_unused_tp</td>
 		<td>anim0072.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0072.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>72</td>
 		<td>creatures/creature_hound/complain_unused_fp</td>
 		<td>anim0073.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0073.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>73</td>
 		<td>creatures/creature_hound/complain_unused_tp</td>
 		<td>anim0074.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0074.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>74</td>
@@ -676,14 +676,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>creatures/creature_horny/complain_unused_fp</td>
 		<td>anim0095.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0095.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>95</td>
 		<td>creatures/creature_horny/complain_unused_tp</td>
 		<td>anim0096.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0096.gif"></td>
-		<td>Unused. Duplicate.</td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>96</td>
@@ -6885,21 +6885,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_dust/magicdust_purple2</td>
 		<td>anim0982.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0982.gif"></td>
-		<td></td>
+		<td>Duplicate.</td>
 	</tr>
 	<tr>
 		<td>982</td>
 		<td>furniture/flagpole_whiteflag_fp</td>
 		<td>anim0983.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0983.gif"></td>
-		<td></td>
+		<td>Added for KeeperFX.</td>
 	</tr>
 	<tr>
 		<td>983</td>
 		<td>furniture/flagpole_whiteflag_tp</td>
 		<td>anim0984.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0984.gif"></td>
-		<td></td>
+		<td>Added for KeeperFX.</td>
 	</tr>
 	</tbody>
 </table>
