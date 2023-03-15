@@ -2367,308 +2367,308 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 	</tr>
 	<tr>
 		<td>336</td>
-		<td>creatures/creature_dwarfa/walk_fp</td>
+		<td>creatures/creature_tunneller/walk_fp</td>
 		<td>anim0337.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0337.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>337</td>
-		<td>creatures/creature_dwarfa/walk_tp</td>
+		<td>creatures/creature_tunneller/walk_tp</td>
 		<td>anim0338.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0338.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>338</td>
-		<td>creatures/creature_dwarfa/stand_fp</td>
+		<td>creatures/creature_tunneller/stand_fp</td>
 		<td>anim0339.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0339.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>339</td>
-		<td>creatures/creature_dwarfa/stand_tp</td>
+		<td>creatures/creature_tunneller/stand_tp</td>
 		<td>anim0340.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0340.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>340</td>
-		<td>creatures/creature_dwarfa/attack_fp</td>
+		<td>creatures/creature_tunneller/attack_fp</td>
 		<td>anim0341.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0341.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>341</td>
-		<td>creatures/creature_dwarfa/attack_tp</td>
+		<td>creatures/creature_tunneller/attack_tp</td>
 		<td>anim0342.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0342.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>342</td>
-		<td>creatures/creature_dwarfa/hit_fp</td>
+		<td>creatures/creature_tunneller/hit_fp</td>
 		<td>anim0343.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0343.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>343</td>
-		<td>creatures/creature_dwarfa/hit_tp</td>
+		<td>creatures/creature_tunneller/hit_tp</td>
 		<td>anim0344.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0344.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>344</td>
-		<td>creatures/creature_dwarfa/complain_fp</td>
+		<td>creatures/creature_tunneller/complain_fp</td>
 		<td>anim0345.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0345.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>345</td>
-		<td>creatures/creature_dwarfa/complain_tp</td>
+		<td>creatures/creature_tunneller/complain_tp</td>
 		<td>anim0346.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0346.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>346</td>
-		<td>creatures/creature_dwarfa/dying_fp</td>
+		<td>creatures/creature_tunneller/dying_fp</td>
 		<td>anim0347.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0347.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>347</td>
-		<td>creatures/creature_dwarfa/dying_tp</td>
+		<td>creatures/creature_tunneller/dying_tp</td>
 		<td>anim0348.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0348.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>348</td>
-		<td>creatures/creature_dwarfa/pickedup_fp</td>
+		<td>creatures/creature_tunneller/pickedup_fp</td>
 		<td>anim0349.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0349.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>349</td>
-		<td>creatures/creature_dwarfa/pickedup_tp</td>
+		<td>creatures/creature_tunneller/pickedup_tp</td>
 		<td>anim0350.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0350.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>350</td>
-		<td>creatures/creature_dwarfa/celebrate_fp</td>
+		<td>creatures/creature_tunneller/celebrate_fp</td>
 		<td>anim0351.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0351.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>351</td>
-		<td>creatures/creature_dwarfa/celebrate_tp</td>
+		<td>creatures/creature_tunneller/celebrate_tp</td>
 		<td>anim0352.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0352.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>352</td>
-		<td>creatures/creature_dwarfa/lairsleep_fp</td>
+		<td>creatures/creature_tunneller/lairsleep_fp</td>
 		<td>anim0353.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0353.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>353</td>
-		<td>creatures/creature_dwarfa/lairsleep_tp</td>
+		<td>creatures/creature_tunneller/lairsleep_tp</td>
 		<td>anim0354.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0354.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>354</td>
-		<td>creatures/creature_dwarfa/slapped_fp</td>
+		<td>creatures/creature_tunneller/slapped_fp</td>
 		<td>anim0355.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0355.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>355</td>
-		<td>creatures/creature_dwarfa/slapped_tp</td>
+		<td>creatures/creature_tunneller/slapped_tp</td>
 		<td>anim0356.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0356.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>356</td>
-		<td>creatures/creature_dwarfa/eatchicken_fp</td>
+		<td>creatures/creature_tunneller/eatchicken_fp</td>
 		<td>anim0357.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0357.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>357</td>
-		<td>creatures/creature_dwarfa/eatchicken_tp</td>
+		<td>creatures/creature_tunneller/eatchicken_tp</td>
 		<td>anim0358.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0358.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>358</td>
-		<td>creatures/creature_tunneller/walk_fp</td>
+		<td>creatures/creature_dwarfa/walk_fp</td>
 		<td>anim0359.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0359.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>359</td>
-		<td>creatures/creature_tunneller/walk_tp</td>
+		<td>creatures/creature_dwarfa/walk_tp</td>
 		<td>anim0360.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0360.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>360</td>
-		<td>creatures/creature_tunneller/stand_fp</td>
+		<td>creatures/creature_dwarfa/stand_fp</td>
 		<td>anim0361.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0361.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>361</td>
-		<td>creatures/creature_tunneller/stand_tp</td>
+		<td>creatures/creature_dwarfa/stand_tp</td>
 		<td>anim0362.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0362.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>362</td>
-		<td>creatures/creature_tunneller/attack_fp</td>
+		<td>creatures/creature_dwarfa/attack_fp</td>
 		<td>anim0363.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0363.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>363</td>
-		<td>creatures/creature_tunneller/attack_tp</td>
+		<td>creatures/creature_dwarfa/attack_tp</td>
 		<td>anim0364.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0364.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>364</td>
-		<td>creatures/creature_tunneller/hit_fp</td>
+		<td>creatures/creature_dwarfa/hit_fp</td>
 		<td>anim0365.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0365.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>365</td>
-		<td>creatures/creature_tunneller/hit_tp</td>
+		<td>creatures/creature_dwarfa/hit_tp</td>
 		<td>anim0366.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0366.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>366</td>
-		<td>creatures/creature_tunneller/complain_fp</td>
+		<td>creatures/creature_dwarfa/complain_fp</td>
 		<td>anim0367.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0367.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>367</td>
-		<td>creatures/creature_tunneller/complain_tp</td>
+		<td>creatures/creature_dwarfa/complain_tp</td>
 		<td>anim0368.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0368.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>368</td>
-		<td>creatures/creature_tunneller/dying_fp</td>
+		<td>creatures/creature_dwarfa/dying_fp</td>
 		<td>anim0369.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0369.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>369</td>
-		<td>creatures/creature_tunneller/dying_tp</td>
+		<td>creatures/creature_dwarfa/dying_tp</td>
 		<td>anim0370.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0370.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>370</td>
-		<td>creatures/creature_tunneller/pickedup_fp</td>
+		<td>creatures/creature_dwarfa/pickedup_fp</td>
 		<td>anim0371.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0371.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>371</td>
-		<td>creatures/creature_tunneller/pickedup_tp</td>
+		<td>creatures/creature_dwarfa/pickedup_tp</td>
 		<td>anim0372.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0372.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>372</td>
-		<td>creatures/creature_tunneller/celebrate_fp</td>
+		<td>creatures/creature_dwarfa/celebrate_fp</td>
 		<td>anim0373.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0373.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>373</td>
-		<td>creatures/creature_tunneller/celebrate_tp</td>
+		<td>creatures/creature_dwarfa/celebrate_tp</td>
 		<td>anim0374.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0374.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>374</td>
-		<td>creatures/creature_tunneller/lairsleep_fp</td>
+		<td>creatures/creature_dwarfa/lairsleep_fp</td>
 		<td>anim0375.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0375.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>375</td>
-		<td>creatures/creature_tunneller/lairsleep_tp</td>
+		<td>creatures/creature_dwarfa/lairsleep_tp</td>
 		<td>anim0376.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0376.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>376</td>
-		<td>creatures/creature_tunneller/slapped_fp</td>
+		<td>creatures/creature_dwarfa/slapped_fp</td>
 		<td>anim0377.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0377.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>377</td>
-		<td>creatures/creature_tunneller/slapped_tp</td>
+		<td>creatures/creature_dwarfa/slapped_tp</td>
 		<td>anim0378.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0378.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>378</td>
-		<td>creatures/creature_tunneller/eatchicken_fp</td>
+		<td>creatures/creature_dwarfa/eatchicken_fp</td>
 		<td>anim0379.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0379.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>379</td>
-		<td>creatures/creature_tunneller/eatchicken_tp</td>
+		<td>creatures/creature_dwarfa/eatchicken_tp</td>
 		<td>anim0380.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0380.gif"></td>
 		<td></td>
