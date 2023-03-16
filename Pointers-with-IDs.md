@@ -125,7 +125,7 @@ This section covers the list of pointer IDs, their location in the FXGraphics fo
 	</tr>
 	<tr>
 		<td>16-24</td>
-		<td>quadptr_any_lv1.png-quadptr_any_lv9.png</td>
+		<td>quadptr_any_lv1.png-<br>quadptr_any_lv9.png</td>
 		<td>pointer0016-0024.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0016-0024.gif"></td>
 		<td></td>
@@ -237,91 +237,91 @@ This section covers the list of pointer IDs, their location in the FXGraphics fo
 	</tr>
 	<tr>
 		<td>40-47</td>
-		<td>quadptr_power_cta_fr1.png-quadptr_power_cta_fr8.png</td>
+		<td>quadptr_power_cta_fr1.png-<br>quadptr_power_cta_fr8.png</td>
 		<td>pointer0040-0047.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0040-0047.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>48-55</td>
-		<td>quadptr_power_conceal_fr1.png-quadptr_power_conceal_fr8.png</td>
+		<td>quadptr_power_conceal_fr1.png-<br>quadptr_power_conceal_fr8.png</td>
 		<td>pointer0048-0055.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0048-0055.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>56-63</td>
-		<td>quadptr_power_chicken_fr1.png-quadptr_power_chicken_fr8.png</td>
+		<td>quadptr_power_chicken_fr1.png-<br>quadptr_power_chicken_fr8.png</td>
 		<td>pointer0056-0063.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0056-0063.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>64-71</td>
-		<td>quadptr_power_disease_fr1.png-quadptr_power_disease_fr8.png</td>
+		<td>quadptr_power_disease_fr1.png-<br>quadptr_power_disease_fr8.png</td>
 		<td>pointer0064-0071.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0064-0071.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>72-79</td>
-		<td>quadptr_power_destrwall_fr1.png-quadptr_power_destrwall_fr8.png</td>
+		<td>quadptr_power_destrwall_fr1.png-<br>quadptr_power_destrwall_fr8.png</td>
 		<td>pointer0072-0079.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0072-0079.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>80-87</td>
-		<td>quadptr_power_mkdigger_fr1.png-quadptr_power_mkdigger_fr8.png</td>
+		<td>quadptr_power_mkdigger_fr1.png-<br>quadptr_power_mkdigger_fr8.png</td>
 		<td>pointer0080-0087.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0080-0087.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>88-95</td>
-		<td>quadptr_power_lightning_fr1.png-quadptr_power_lightning_fr8.png</td>
+		<td>quadptr_power_lightning_fr1.png-<br>quadptr_power_lightning_fr8.png</td>
 		<td>pointer0088-0095.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0088-0095.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>96-103</td>
-		<td>quadptr_power_possess_fr1.png-quadptr_power_possess_fr8.png</td>
+		<td>quadptr_power_possess_fr1.png-<br>quadptr_power_possess_fr8.png</td>
 		<td>pointer0096-0103.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0096-0103.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>104-111</td>
-		<td>quadptr_power_heal_fr1.png-quadptr_power_heal_fr8.png</td>
+		<td>quadptr_power_heal_fr1.png-<br>quadptr_power_heal_fr8.png</td>
 		<td>pointer0104-0111.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0104-0111.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>112-119</td>
-		<td>quadptr_power_armor_fr1.png-quadptr_power_armor_fr8.png</td>
+		<td>quadptr_power_armor_fr1.png-<br>quadptr_power_armor_fr8.png</td>
 		<td>pointer0112-0119.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0112-0119.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>120-127</td>
-		<td>quadptr_power_cavein_fr1.png-quadptr_power_cavein_fr8.png</td>
+		<td>quadptr_power_cavein_fr1.png-<br>quadptr_power_cavein_fr8.png</td>
 		<td>pointer0120-0127.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0120-0127.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>128-135</td>
-		<td>quadptr_power_speed_fr1.png-quadptr_power_speed_fr8.png</td>
+		<td>quadptr_power_speed_fr1.png-<br>quadptr_power_speed_fr8.png</td>
 		<td>pointer0128-0135.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0128-0135.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>136-143</td>
-		<td>quadptr_power_sight_fr1.png-quadptr_power_sight_fr8.png</td>
+		<td>quadptr_power_sight_fr1.png-<br>quadptr_power_sight_fr8.png</td>
 		<td>pointer0136-0143.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0136-0143.gif"></td>
 		<td></td>
@@ -594,7 +594,7 @@ This section covers the list of pointer IDs, their location in the FXGraphics fo
 	</tr>
 	<tr>
 		<td>182-189</td>
-		<td>quadptr_power_timebomb_fr1.png-quadptr_power_timebomb_fr8.png</td>
+		<td>quadptr_power_timebomb_fr1.png-<br>quadptr_power_timebomb_fr8.png</td>
 		<td>pointer0182-0189.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0182-0189.gif"></td>
 		<td></td>
