@@ -1,3 +1,3 @@
 Welcome to the FXAnims wiki!
-
-For a list of animations by ID number, go <a href="https://github.com/dkfans/FXAnims/wiki/Sprite-animations-with-IDs">here</a>.
+* <a href="https://github.com/dkfans/FXAnims/wiki/Sprite-animations-with-IDs">Animations by ID number.</a>
+* <a href="https://github.com/dkfans/FXAnims/wiki/Pointers-with-IDs">Pointers by ID number.</a>
