@@ -594,7 +594,7 @@ This section covers the list of pointer IDs, their location in the FXGraphics fo
 	</tr>
 	<tr>
 		<td>182-189</td>
-		<td>quadptr_power_timebomb_fr1.png - <br>quadptr_power_timebomb_fr8.png</td>
+		<td>quadptr_power_timebomb_fr1.png-<br>quadptr_power_timebomb_fr8.png</td>
 		<td>pointer0182-0189.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0182-0189.gif"></td>
 		<td>Custom for Keeper FX.</td>
