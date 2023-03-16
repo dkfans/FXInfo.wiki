@@ -331,364 +331,364 @@ This section covers the list of pointer IDs, their location in the FXGraphics fo
 		<td>tileptr_terrain_impenetrable.png</td>
 		<td>pointer0144.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0144.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>145</td>
 		<td>tileptr_terrain_gold.png</td>
 		<td>pointer0145.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0145.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>146</td>
 		<td>tileptr_terrain_earth.png</td>
 		<td>pointer0146.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0146.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>147</td>
 		<td>tileptr_terrain_reinforced.png</td>
 		<td>pointer0147.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0147.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>148</td>
 		<td>tileptr_terrain_path.png</td>
 		<td>pointer0148.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0148.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>149</td>
 		<td>tileptr_terrain_claimed.png</td>
 		<td>pointer0149.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0149.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>150</td>
 		<td>tileptr_terrain_lava.png</td>
 		<td>pointer0150.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0150.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>151</td>
 		<td>tileptr_terrain_water.png</td>
 		<td>pointer0151.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0151.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>152</td>
 		<td>tileptr_terrain_gems.png</td>
 		<td>pointer0152.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0152.png"></td>
-		<td></td>
+		<td>Added for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>153</td>
 		<td>tileptr_power_mkdigger.png</td>
 		<td>pointer0153.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0153.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>154</td>
 		<td>tileptr_mkcreature.png</td>
 		<td>pointer0154.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0154.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>155</td>
 		<td>tileptr_mvcreature.png</td>
 		<td>pointer0155.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0155.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>156</td>
 		<td>tileptr_mystery.png</td>
 		<td>pointer0156.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0156.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>157</td>
 		<td>tileptr_trap_arrow.png</td>
 		<td>pointer0157.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0157.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>158</td>
 		<td>tileptr_trap_fireball.png</td>
 		<td>pointer0158.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0158.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>159</td>
 		<td>tileptr_trap_flame.png</td>
 		<td>pointer0159.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0159.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>160</td>
 		<td>tileptr_trap_freeze.png</td>
 		<td>pointer0160.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0160.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>161</td>
 		<td>tileptr_trap_hail.png</td>
 		<td>pointer0161.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0161.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>162</td>
 		<td>tileptr_trap_meteor.png</td>
 		<td>pointer0162.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0162.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>163</td>
 		<td>tileptr_trap_missile.png</td>
 		<td>pointer0163.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0163.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>164</td>
 		<td>tileptr_trap_wind.png</td>
 		<td>pointer0164.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0164.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>165</td>
 		<td>tileptr_room_portal.png</td>
 		<td>pointer0165.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0165.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>166</td>
 		<td>tileptr_trap_dedlycld.png</td>
 		<td>pointer0166.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0166.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>167</td>
 		<td>tileptr_trap_dig.png</td>
 		<td>pointer0167.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0167.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>168</td>
 		<td>tileptr_trap_hand.png</td>
 		<td>pointer0168.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0168.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>169</td>
 		<td>tileptr_trap_sword.png</td>
 		<td>pointer0169.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0169.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>170</td>
 		<td>tileptr_trap_flight.png</td>
 		<td>pointer0170.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0170.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>171</td>
 		<td>tileptr_trap_grenade.png</td>
 		<td>pointer0171.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0171.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>172</td>
 		<td>tileptr_trap_navmissl.png</td>
 		<td>pointer0172.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0172.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>173</td>
 		<td>tileptr_trap_light.png</td>
 		<td>pointer0173.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0173.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>174</td>
 		<td>tileptr_trap_slowdn.png</td>
 		<td>pointer0174.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0174.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>175</td>
 		<td>tileptr_trap_teleport.png</td>
 		<td>pointer0175.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0175.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>176</td>
 		<td>tileptr_trap_drain.png</td>
 		<td>pointer0176.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0176.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>177</td>
 		<td>tileptr_trap_timer.png</td>
 		<td>pointer0177.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0177.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>178</td>
 		<td>tileptr_trap_lavamlt.png</td>
 		<td>pointer0178.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0178.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>179</td>
 		<td>tileptr_trap_rebound.png</td>
 		<td>pointer0179.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0179.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>180</td>
 		<td>tileptr_trap_whip.png</td>
 		<td>pointer0180.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0180.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>181</td>
 		<td>tileptr_trap_timebomb.png</td>
 		<td>pointer0181.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0181.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>182-189</td>
 		<td>quadptr_power_timebomb_fr1.png - <br>quadptr_power_timebomb_fr8.png</td>
 		<td>pointer0182-0189.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0182-0189.gif"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>190</td>
 		<td>tileptr_power_possess.png</td>
 		<td>pointer0190.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0190.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>191</td>
 		<td>tileptr_power_sight.png</td>
 		<td>pointer0191.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0191.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>192</td>
 		<td>tileptr_power_speed.png</td>
 		<td>pointer0192.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0192.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>193</td>
 		<td>tileptr_power_cta.png</td>
 		<td>pointer0193.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0193.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>194</td>
 		<td>tileptr_power_conceal.png</td>
 		<td>pointer0194.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0194.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>195</td>
 		<td>tileptr_power_cavein.png</td>
 		<td>pointer0195.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0195.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>196</td>
 		<td>tileptr_power_heal.png</td>
 		<td>pointer0196.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0196.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>197</td>
 		<td>tileptr_power_lightning.png</td>
 		<td>pointer0197.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0197.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>198</td>
 		<td>tileptr_power_armor.png</td>
 		<td>pointer0198.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0198.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>199</td>
 		<td>tileptr_power_chicken.png</td>
 		<td>pointer0199.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0199.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>200</td>
 		<td>tileptr_power_disease.png</td>
 		<td>pointer0200.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0200.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>201</td>
 		<td>tileptr_power_armageddon.png</td>
 		<td>pointer0201.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0201.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>202</td>
 		<td>tileptr_power_destrwall.png</td>
 		<td>pointer0202.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/pointer-64/pointer0202.png"></td>
-		<td></td>
+		<td>Unused Keeper Spell pointer. Readded for Keeper FX.</td>
 	</tr>
 </tbody>
 </table>
