@@ -2634,14 +2634,14 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 		<td>crspell_32/wind_std.png<br>crspell_64/wind_std.png</td>
 		<td>gui2_32_icon0374.png<br>gui2_64_icon0374.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0374.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0374.png"></td>
-		<td>Unused.</td>
+		<td>Unused and corrected.</td>
 	</tr>
 	<tr>
 		<td>375</td>
 		<td>crspell_32/wind_dis.png<br>crspell_64/wind_dis.png</td>
 		<td>gui2_32_icon0375.png<br>gui2_64_icon0375.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0375.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0375.png"></td>
-		<td>Unused.</td>
+		<td>Unused and corrected.</td>
 	</tr>
 	<tr>
 		<td>376</td>
