@@ -2508,280 +2508,280 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 		<td>crspell_32/heal_std.png<br>crspell_64/heal_std.png</td>
 		<td>gui2_32_icon0356.png<br>gui2_64_icon0356.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0356.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0356.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>357</td>
 		<td>crspell_32/heal_dis.png<br>crspell_64/heal_dis.png</td>
 		<td>gui2_32_icon0357.png<br>gui2_64_icon0357.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0357.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0357.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>358</td>
 		<td>crspell_32/poisncld_std.png<br>crspell_64/poisncld_std.png</td>
 		<td>gui2_32_icon0358.png<br>gui2_64_icon0358.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0358.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0358.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>359</td>
 		<td>crspell_32/poisncld_dis.png<br>crspell_64/poisncld_dis.png</td>
 		<td>gui2_32_icon0359.png<br>gui2_64_icon0359.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0359.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0359.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>360</td>
 		<td>crspell_32/conceal_std.png<br>crspell_64/conceal_std.png</td>
 		<td>gui2_32_icon0360.png<br>gui2_64_icon0360.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0360.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0360.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>361</td>
 		<td>crspell_32/conceal_dis.png<br>crspell_64/conceal_dis.png</td>
 		<td>gui2_32_icon0361.png<br>gui2_64_icon0361.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0361.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0361.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>362</td>
 		<td>crspell_32/teleport_std.png<br>crspell_64/teleport_std.png</td>
 		<td>gui2_32_icon0362.png<br>gui2_64_icon0362.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0362.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0362.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>363</td>
 		<td>crspell_32/teleport_dis.png<br>crspell_64/teleport_dis.png</td>
 		<td>gui2_32_icon0363.png<br>gui2_64_icon0363.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0363.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0363.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>364</td>
 		<td>crspell_32/speedup_std.png<br>crspell_64/speedup_std.png</td>
 		<td>gui2_32_icon0364.png<br>gui2_64_icon0364.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0364.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0364.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>365</td>
 		<td>crspell_32/speedup_dis.png<br>crspell_64/speedup_dis.png</td>
 		<td>gui2_32_icon0365.png<br>gui2_64_icon0365.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0365.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0365.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>366</td>
 		<td>crspell_32/slowdn_std.png<br>crspell_64/slowdn_std.png</td>
 		<td>gui2_32_icon0366.png<br>gui2_64_icon0366.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0366.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0366.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>367</td>
 		<td>crspell_32/slowdn_dis.png<br>crspell_64/slowdn_dis.png</td>
 		<td>gui2_32_icon0367.png<br>gui2_64_icon0367.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0367.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0367.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>368</td>
 		<td>crspell_32/missle_std.png<br>crspell_64/missle_std.png</td>
 		<td>gui2_32_icon0368.png<br>gui2_64_icon0368.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0368.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0368.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>369</td>
 		<td>crspell_32/missle_dis.png<br>crspell_64/missle_dis.png</td>
 		<td>gui2_32_icon0369.png<br>gui2_64_icon0369.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0369.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0369.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>370</td>
 		<td>crspell_32/navmissl_std.png<br>crspell_64/navmissl_std.png</td>
 		<td>gui2_32_icon0370.png<br>gui2_64_icon0370.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0370.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0370.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>371</td>
 		<td>crspell_32/navmissl_dis.png<br>crspell_64/navmissl_dis.png</td>
 		<td>gui2_32_icon0371.png<br>gui2_64_icon0371.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0371.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0371.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>372</td>
 		<td>crspell_32/flambrth_std.png<br>crspell_64/flambrth_std.png</td>
 		<td>gui2_32_icon0372.png<br>gui2_64_icon0372.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0372.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0372.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>373</td>
 		<td>crspell_32/flambrth_dis.png<br>crspell_64/flambrth_dis.png</td>
 		<td>gui2_32_icon0373.png<br>gui2_64_icon0373.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0373.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0373.png"></td>
-		<td></td>
+		<td>Unused and corrected.</td>
 	</tr>
 	<tr>
 		<td>374</td>
 		<td>crspell_32/wind_std.png<br>crspell_64/wind_std.png</td>
 		<td>gui2_32_icon0374.png<br>gui2_64_icon0374.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0374.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0374.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>375</td>
 		<td>crspell_32/wind_dis.png<br>crspell_64/wind_dis.png</td>
 		<td>gui2_32_icon0375.png<br>gui2_64_icon0375.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0375.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0375.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>376</td>
 		<td>crspell_32/light_std.png<br>crspell_64/light_std.png</td>
 		<td>gui2_32_icon0376.png<br>gui2_64_icon0376.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0376.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0376.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>377</td>
 		<td>crspell_32/light_dis.png<br>crspell_64/light_dis.png</td>
 		<td>gui2_32_icon0377.png<br>gui2_64_icon0377.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0377.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0377.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>378</td>
 		<td>crspell_32/flight_std.png<br>crspell_64/flight_std.png</td>
 		<td>gui2_32_icon0378.png<br>gui2_64_icon0378.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0378.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0378.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>379</td>
 		<td>crspell_32/flight_dis.png<br>crspell_64/flight_dis.png</td>
 		<td>gui2_32_icon0379.png<br>gui2_64_icon0379.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0379.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0379.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>380</td>
 		<td>crspell_32/sight_std.png<br>crspell_64/sight_std.png</td>
 		<td>gui2_32_icon0380.png<br>gui2_64_icon0380.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0380.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0380.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>381</td>
 		<td>crspell_32/sight_dis.png<br>crspell_64/sight_dis.png</td>
 		<td>gui2_32_icon0381.png<br>gui2_64_icon0381.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0381.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0381.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>382</td>
 		<td>crspell_32/grenade_std.png<br>crspell_64/grenade_std.png</td>
 		<td>gui2_32_icon0382.png<br>gui2_64_icon0382.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0382.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0382.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>383</td>
 		<td>crspell_32/grenade_dis.png<br>crspell_64/grenade_dis.png</td>
 		<td>gui2_32_icon0383.png<br>gui2_64_icon0383.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0383.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0383.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>384</td>
 		<td>crspell_32/hailstrm_std.png<br>crspell_64/hailstrm_std.png</td>
 		<td>gui2_32_icon0384.png<br>gui2_64_icon0384.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0384.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0384.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>385</td>
 		<td>crspell_32/hailstrm_dis.png<br>crspell_64/hailstrm_dis.png</td>
 		<td>gui2_32_icon0385.png<br>gui2_64_icon0385.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0385.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0385.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>386</td>
 		<td>crspell_32/wop_std.png<br>crspell_64/wop_std.png</td>
 		<td>gui2_32_icon0386.png<br>gui2_64_icon0386.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0386.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0386.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>387</td>
 		<td>crspell_32/wop_dis.png<br>crspell_64/wop_dis.png</td>
 		<td>gui2_32_icon0387.png<br>gui2_64_icon0387.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0387.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0387.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>388</td>
 		<td>crspell_32/dedlycld_std.png<br>crspell_64/dedlycld_std.png</td>
 		<td>gui2_32_icon0388.png<br>gui2_64_icon0388.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0388.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0388.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>389</td>
 		<td>crspell_32/dedlycld_dis.png<br>crspell_64/dedlycld_dis.png</td>
 		<td>gui2_32_icon0389.png<br>gui2_64_icon0389.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0389.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0389.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>390</td>
 		<td>crspell_32/dig_std.png<br>crspell_64/dig_std.png</td>
 		<td>gui2_32_icon0390.png<br>gui2_64_icon0390.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0390.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0390.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>391</td>
 		<td>crspell_32/dig_dis.png<br>crspell_64/dig_dis.png</td>
 		<td>gui2_32_icon0391.png<br>gui2_64_icon0391.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0391.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0391.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>392</td>
 		<td>crspell_32/sword_std.png<br>crspell_64/sword_std.png</td>
 		<td>gui2_32_icon0392.png<br>gui2_64_icon0392.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0392.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0392.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>393</td>
 		<td>crspell_32/sword_dis.png<br>crspell_64/sword_dis.png</td>
 		<td>gui2_32_icon0393.png<br>gui2_64_icon0393.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0393.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0393.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>394</td>
 		<td>crspell_32/whip_std.png<br>crspell_64/whip_std.png</td>
 		<td>gui2_32_icon0394.png<br>gui2_64_icon0394.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0394.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0394.png"></td>
-		<td></td>
+		<td>May be moved in future.</td>
 	</tr>
 	<tr>
 		<td>395</td>
 		<td>crspell_32/whip_dis.png<br>crspell_64/whip_dis.png</td>
 		<td>gui2_32_icon0395.png<br>gui2_64_icon0395.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0395.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0395.png"></td>
-		<td></td>
+		<td>May be moved in future.</td>
 	</tr>
 	<tr>
 		<td>396</td>
@@ -3621,301 +3621,301 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 		<td>symbols_32/creatr_stat_traingcst_std.png<br>symbols_64/creatr_stat_traingcst_std.png</td>
 		<td>gui2_32_icon0515.png<br>gui2_64_icon0515.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0515.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0515.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>516</td>
 		<td>symbols_32/creatr_stat_scavngcst_std.png<br>symbols_64/creatr_stat_scavngcst_std.png</td>
 		<td>gui2_32_icon0516.png<br>gui2_64_icon0516.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0516.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0516.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>517</td>
 		<td>crspell_32/arrow_std.png<br>crspell_64/arrow_std.png</td>
 		<td>gui2_32_icon0517.png<br>gui2_64_icon0517.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0517.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0517.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>518</td>
 		<td>crspell_32/arrow_dis.png<br>crspell_64/arrow_dis.png</td>
 		<td>gui2_32_icon0518.png<br>gui2_64_icon0518.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0518.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0518.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>519</td>
 		<td>crspell_32/drain_std.png<br>crspell_64/drain_std.png</td>
 		<td>gui2_32_icon0519.png<br>gui2_64_icon0519.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0519.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0519.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>520</td>
 		<td>crspell_32/drain_dis.png<br>crspell_64/drain_dis.png</td>
 		<td>gui2_32_icon0520.png<br>gui2_64_icon0520.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0520.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0520.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>521</td>
 		<td>crspell_32/fireball_std.png<br>crspell_64/fireball_std.png</td>
 		<td>gui2_32_icon0521.png<br>gui2_64_icon0521.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0521.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0521.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>522</td>
 		<td>crspell_32/fireball_dis.png<br>crspell_64/fireball_dis.png</td>
 		<td>gui2_32_icon0522.png<br>gui2_64_icon0522.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0522.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0522.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>523</td>
 		<td>crspell_32/freeze_std.png<br>crspell_64/freeze_std.png</td>
 		<td>gui2_32_icon0523.png<br>gui2_64_icon0523.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0523.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0523.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>524</td>
 		<td>crspell_32/freeze_dis.png<br>crspell_64/freeze_dis.png</td>
 		<td>gui2_32_icon0524.png<br>gui2_64_icon0524.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0524.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0524.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>525</td>
 		<td>crspell_32/meteor_std.png<br>crspell_64/meteor_std.png</td>
 		<td>gui2_32_icon0525.png<br>gui2_64_icon0525.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0525.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0525.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>526</td>
 		<td>crspell_32/meteor_dis.png<br>crspell_64/meteor_dis.png</td>
 		<td>gui2_32_icon0526.png<br>gui2_64_icon0526.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0526.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0526.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>527</td>
 		<td>crspell_32/hand_std.png<br>crspell_64/hand_std.png</td>
 		<td>gui2_32_icon0527.png<br>gui2_64_icon0527.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0527.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0527.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>528</td>
 		<td>crspell_32/hand_dis.png<br>crspell_64/hand_dis.png</td>
 		<td>gui2_32_icon0528.png<br>gui2_64_icon0528.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0528.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0528.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>529</td>
 		<td>trapdoor_32/trap_crate_std.png<br>trapdoor_64/trap_crate_std.png</td>
 		<td>gui2_32_icon0529.png<br>gui2_64_icon0529.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0529.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0529.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>530</td>
 		<td>trapdoor_32/trap_crate_dis.png<br>trapdoor_64/trap_crate_dis.png</td>
 		<td>gui2_32_icon0530.png<br>gui2_64_icon0530.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0530.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0530.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>531</td>
 		<td>trapdoor_16/trap_crate_std.png<br>trapdoor_32/trap_crate_std.png</td>
 		<td>gui2_32_icon0531.png<br>gui2_64_icon0531.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0531.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0531.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>532</td>
 		<td>trapdoor_16/trap_crate_dis.png<br>trapdoor_32/trap_crate_dis.png</td>
 		<td>gui2_32_icon0532.png<br>gui2_64_icon0532.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0532.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0532.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>533</td>
 		<td>plyrsym_16/symbol_player_white_std.png<br>plyrsym_32/symbol_player_white_std.png</td>
 		<td>gui2_32_icon0533.png<br>gui2_64_icon0533.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0533.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0533.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>534</td>
 		<td>plyrsym_16/symbol_player_white_good_std.png<br>plyrsym_32/symbol_player_white_good_std.png</td>
 		<td>gui2_32_icon0534.png<br>gui2_64_icon0534.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0534.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0534.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>535</td>
 		<td>plyrsym_16/symbol_player_red_dead.png<br>plyrsym_32/symbol_player_red_dead.png</td>
 		<td>gui2_32_icon0535.png<br>gui2_64_icon0535.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0535.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0535.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>536</td>
 		<td>plyrsym_16/symbol_player_blue_dead.png<br>plyrsym_32/symbol_player_blue_dead.png</td>
 		<td>gui2_32_icon0536.png<br>gui2_64_icon0536.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0536.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0536.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>537</td>
 		<td>plyrsym_16/symbol_player_green_dead.png<br>plyrsym_32/symbol_player_green_dead.png</td>
 		<td>gui2_32_icon0537.png<br>gui2_64_icon0537.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0537.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0537.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>538</td>
 		<td>plyrsym_16/symbol_player_yellow_dead.png<br>plyrsym_32/symbol_player_yellow_dead.png</td>
 		<td>gui2_32_icon0538.png<br>gui2_64_icon0538.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0538.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0538.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>539</td>
 		<td>plyrsym_16/symbol_player_white_dead.png<br>plyrsym_32/symbol_player_white_dead.png</td>
 		<td>gui2_32_icon0539.png<br>gui2_64_icon0539.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0539.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0539.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>540</td>
 		<td>plyrsym_16/symbol_player_white_good_dead.png<br>plyrsym_32/symbol_player_white_good_dead.png</td>
 		<td>gui2_32_icon0540.png<br>gui2_64_icon0540.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0540.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0540.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>541</td>
 		<td>plyrsym_16/symbol_player_any_dead.png<br>plyrsym_32/symbol_player_any_dead.png</td>
 		<td>gui2_32_icon0541.png<br>gui2_64_icon0541.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0541.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0541.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>542</td>
 		<td>plyrsym_16/symbol_room_white_std.png<br>plyrsym_32/symbol_room_white_std.png</td>
 		<td>gui2_32_icon0542.png<br>gui2_64_icon0542.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0542.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0542.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>543</td>
 		<td>room_32/portal_std.png<br>room_64/portal_std.png</td>
 		<td>gui2_32_icon0543.png<br>gui2_64_icon0543.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0543.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0543.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>544</td>
 		<td>room_32/portal_dis.png<br>room_64/portal_dis.png</td>
 		<td>gui2_32_icon0544.png<br>gui2_64_icon0544.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0544.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0544.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>545</td>
 		<td>room_16/portal_std.png<br>room_32/portal_std.png</td>
 		<td>gui2_32_icon0545.png<br>gui2_64_icon0545.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0545.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0545.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>546</td>
 		<td>room_16/portal_dis.png<br>room_32/portal_dis.png</td>
 		<td>gui2_32_icon0546.png<br>gui2_64_icon0546.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0546.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0546.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>547</td>
 		<td>rpanel_32/rpanel_extra.png<br>rpanel_64/rpanel_extra.png</td>
 		<td>gui2_32_icon0547.png<br>gui2_64_icon0547.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0547.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0547.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>548</td>
 		<td>crspell_16/timer_std.png<br>crspell_32/timer_std.png</td>
 		<td>gui2_32_icon0548.png<br>gui2_64_icon0548.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0548.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0548.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>549</td>
 		<td>crspell_16/timer_dis.png<br>crspell_32/timer_dis.png</td>
 		<td>gui2_32_icon0549.png<br>gui2_64_icon0549.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0549.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0549.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>550</td>
 		<td>keepower_16/timebomb_std.png<br>keepower_32/timebomb_std.png</td>
 		<td>gui2_32_icon0550.png<br>gui2_64_icon0550.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0550.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0550.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>551</td>
 		<td>keepower_16/timebomb_dis.png<br>keepower_32/timebomb_dis.png</td>
 		<td>gui2_32_icon0551.png<br>gui2_64_icon0551.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0551.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0551.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>552</td>
 		<td>keepower_32/timebomb_std.png<br>keepower_64/timebomb_std.png</td>
 		<td>gui2_32_icon0552.png<br>gui2_64_icon0552.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0552.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0552.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>553</td>
 		<td>keepower_32/timebomb_dis.png<br>keepower_64/timebomb_dis.png</td>
 		<td>gui2_32_icon0553.png<br>gui2_64_icon0553.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0553.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0553.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>554</td>
 		<td>crspell_32/timer_std.png<br>crspell_64/timer_std.png</td>
 		<td>gui2_32_icon0554.png<br>gui2_64_icon0554.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0554.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0554.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>555</td>
 		<td>crspell_32/timer_dis.png<br>crspell_64/timer_dis.png</td>
 		<td>gui2_32_icon0555.png<br>gui2_64_icon0555.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0555.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0555.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>556</td>
 		<td>crspell_32/rebound_std.png<br>crspell_64/rebound_std.png</td>
 		<td>gui2_32_icon0556.png<br>gui2_64_icon0556.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0556.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0556.png"></td>
-		<td></td>
+		<td>Custom for Keeper FX.</td>
 	</tr>
 	<tr>
 		<td>557</td>
 		<td>crspell_32/rebound_dis.png<br>crspell_64/rebound_dis.png</td>
 		<td>gui2_32_icon0557.png<br>gui2_64_icon0557.png</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0557.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0557.png"></td>
-		<td></td>
+		<td>Unused.</td>
 	</tr>
 	<tr>
 		<td>558</td>
