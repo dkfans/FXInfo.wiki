@@ -1253,8 +1253,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>177</td>
 		<td>rpanel_32/frame_hex_narrow.png<br>rpanel_64/frame_hex_narrow.png</td>
-		<td>gui2_32_icon0177.png<br>gui2_64_icon0177.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0177.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0177.png"></td>
+		<td>gui2_32_icon0176.png<br>gui2_64_icon0176.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0176.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0176.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -2793,22 +2793,22 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>397</td>
 		<td>rpanel_32/filler_bigblack.png<br>rpanel_64/filler_bigblack.png</td>
-		<td>gui2_32_icon0397.png<br>gui2_64_icon0397.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0397.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0397.png"></td>
+		<td>gui2_32_icon0396.png<br>gui2_64_icon0396.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0396.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0396.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>398</td>
 		<td>rpanel_32/filler_bigblack.png<br>rpanel_64/filler_bigblack.png</td>
-		<td>gui2_32_icon0398.png<br>gui2_64_icon0398.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0398.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0398.png"></td>
+		<td>gui2_32_icon0396.png<br>gui2_64_icon0396.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0396.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0396.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>399</td>
 		<td>rpanel_32/filler_bigblack.png<br>rpanel_64/filler_bigblack.png</td>
-		<td>gui2_32_icon0399.png<br>gui2_64_icon0399.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0399.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0399.png"></td>
+		<td>gui2_32_icon0396.png<br>gui2_64_icon0396.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0396.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0396.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3213,8 +3213,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>457</td>
 		<td>rpanel_32/filler_smallblack.png<br>rpanel_64/filler_smallblack.png</td>
-		<td>gui2_32_icon0457.png<br>gui2_64_icon0457.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0457.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0457.png"></td>
+		<td>gui2_32_icon0456.png<br>gui2_64_icon0456.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0456.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0456.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3360,57 +3360,57 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>478</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0478.png<br>gui2_64_icon0478.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0478.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0478.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>479</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0479.png<br>gui2_64_icon0479.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0479.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0479.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>480</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0480.png<br>gui2_64_icon0480.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0480.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0480.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>481</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0481.png<br>gui2_64_icon0481.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0481.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0481.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>482</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0482.png<br>gui2_64_icon0482.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0482.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0482.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>483</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0483.png<br>gui2_64_icon0483.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0483.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0483.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>484</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0484.png<br>gui2_64_icon0484.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0484.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0484.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>485</td>
 		<td>rpanel_32/filler_line.png<br>rpanel_64/filler_line.png</td>
-		<td>gui2_32_icon0485.png<br>gui2_64_icon0485.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0485.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0485.png"></td>
+		<td>gui2_32_icon0477.png<br>gui2_64_icon0477.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0477.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0477.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3430,29 +3430,29 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>488</td>
 		<td>plyrsym_16/symbol_player_red_std.png<br>plyrsym_32/symbol_player_red_std.png</td>
-		<td>gui2_32_icon0488.png<br>gui2_64_icon0488.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0488.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0488.png"></td>
+		<td>gui2_32_icon0323.png<br>gui2_64_icon0323.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0323.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0323.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>489</td>
 		<td>plyrsym_16/symbol_player_blue_std.png<br>plyrsym_32/symbol_player_blue_std.png</td>
-		<td>gui2_32_icon0489.png<br>gui2_64_icon0489.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0489.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0489.png"></td>
+		<td>gui2_32_icon0325.png<br>gui2_64_icon0325.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0325.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0325.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>490</td>
 		<td>plyrsym_16/symbol_player_green_std.png<br>plyrsym_32/symbol_player_green_std.png</td>
-		<td>gui2_32_icon0490.png<br>gui2_64_icon0490.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0490.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0490.png"></td>
+		<td>gui2_32_icon0327.png<br>gui2_64_icon0327.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0327.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0327.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>491</td>
 		<td>plyrsym_16/symbol_player_yellow_std.png<br>plyrsym_32/symbol_player_yellow_std.png</td>
-		<td>gui2_32_icon0491.png<br>gui2_64_icon0491.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0491.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0491.png"></td>
+		<td>gui2_32_icon0329.png<br>gui2_64_icon0329.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0329.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0329.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3542,8 +3542,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>504</td>
 		<td>options_32/cassist_btn_black.png<br>options_64/cassist_btn_black.png</td>
-		<td>gui2_32_icon0504.png<br>gui2_64_icon0504.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0504.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0504.png"></td>
+		<td>gui2_32_icon0501.png<br>gui2_64_icon0501.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0501.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0501.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3556,8 +3556,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>506</td>
 		<td>options_32/cassist_btn_black.png<br>options_64/cassist_btn_black.png</td>
-		<td>gui2_32_icon0506.png<br>gui2_64_icon0506.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0506.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0506.png"></td>
+		<td>gui2_32_icon0501.png<br>gui2_64_icon0501.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0501.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0501.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3570,8 +3570,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>508</td>
 		<td>options_32/cassist_btn_black.png<br>options_64/cassist_btn_black.png</td>
-		<td>gui2_32_icon0508.png<br>gui2_64_icon0508.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0508.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0508.png"></td>
+		<td>gui2_32_icon0501.png<br>gui2_64_icon0501.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0501.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0501.png"></td>
 		<td></td>
 	</tr>
 	<tr>
@@ -3584,8 +3584,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	<tr>
 		<td>510</td>
 		<td>options_32/cassist_btn_black.png<br>options_64/cassist_btn_black.png</td>
-		<td>gui2_32_icon0510.png<br>gui2_64_icon0510.png</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0510.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0510.png"></td>
+		<td>gui2_32_icon0501.png<br>gui2_64_icon0501.png</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/gui2_32_icon0501.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/gui2_64_icon0501.png"></td>
 		<td></td>
 	</tr>
 	<tr>
