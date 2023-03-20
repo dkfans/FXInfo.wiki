@@ -2225,8 +2225,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	</tr>
 	<tr>
 		<td>316</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
@@ -2498,8 +2498,8 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	</tr>
 	<tr>
 		<td>355</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
@@ -3919,301 +3919,297 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 	</tr>
 	<tr>
 		<td>558</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>559</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>560</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>561</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>562</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>563</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>564</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>565</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>566</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>567</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>568</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>569</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>570</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>571</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>572</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>573</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>574</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>575</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>576</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>577</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>578</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>579</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>580</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>581</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>582</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>583</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>584</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>585</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>586</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>587</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>588</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>589</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>590</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>591</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>592</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>593</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>594</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>595</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>596</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>597</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>598</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>599</td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
-		<td><i><font color="gray">placefiller16.png</font></i><br><i><font color="grey">placefiller32.png</font></i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
+		<td><i>placefiller16.png</i><br><i>placefiller32.png</i></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/gui2-64/placefiller32.png"></td>
 		<td></td>
 	</tr>
-
-
-
-
 </tbody>
 </table>
