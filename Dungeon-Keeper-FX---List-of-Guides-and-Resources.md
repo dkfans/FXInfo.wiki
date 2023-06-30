@@ -171,4 +171,5 @@ IF( PLAYER0, VAMPIRE >= 4 )
 ENDIF
 IF( PLAYER0, VAMPIRE >= 6 )
     SET_GAME_RULE( BodiesForVampire, 25 )
-ENDIF```
+ENDIF
+```
