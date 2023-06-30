@@ -1,3 +1,14 @@
-Welcome to the FXAnims wiki!
-* <a href="https://github.com/dkfans/FXAnims/wiki/Sprite-animations-with-IDs">Animations by ID number.</a>
-* <a href="https://github.com/dkfans/FXAnims/wiki/Pointers-with-IDs">Pointers by ID number.</a>
+Welcome to the FXInfo wiki!
+
+This repo and wiki stores game information for use in Dungeon Keeper FX, such as ingame references and ID numbers for sprites and icons, effects and other material.
+
+* <a href="https://github.com/dkfans/FXInfo/wiki/Sprite-animations-with-IDs">Animations by ID number.</a>
+* <a href="https://github.com/dkfans/FXInfo/wiki/Gui2-icons-with-IDs">Icons by ID number.</a>
+* <a href="https://github.com/dkfans/FXInfo/wiki/Pointers-with-IDs">Pointers by ID number.</a>
+* <a href="https://github.com/dkfans/FXInfo/wiki/Effects-with-IDs">Ingame effects by ID number.</a>
+* <a href="https://github.com/dkfans/FXInfo/wiki/Sounds-with-IDs">Sounds by ID number.</a>
+
+
+
+
+
