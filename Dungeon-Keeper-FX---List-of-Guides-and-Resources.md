@@ -18,7 +18,7 @@ Below is a (hopefully) comprehensive list of resources
   * 🟥Effect Element IDs – **To do.**
   * Sound IDs and associated animations: https://github.com/dkfans/FXAnims/wiki/Sounds-with-IDs
 (needs some more info)
-  * 🟥_What else is needed?_
+  * 🟥What else is needed?
 * Note: These are all manually updated so may not be 100% up-to-date. For up-to-date versions it’s best to check github files directly (it’s recommended to use GitHub Desktop or to download the files if you want to look through them all):
   * Sprites:
     * https://github.com/dkfans/FXGraphics/tree/main/enginefx/sprites-32
