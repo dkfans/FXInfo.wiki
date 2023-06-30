@@ -15,10 +15,10 @@ Below is a (hopefully) comprehensive list of resources
   * Icon IDs (GUI2) and associated graphics: https://github.com/dkfans/FXAnims/wiki/Gui2-icons-with-IDs
   * Effects IDs and associated images: https://github.com/dkfans/FXAnims/wiki/Effects-with-IDs
 (only a video for now, if someone could extract the clips that’d be great)
-  * Effect Element IDs – missing.
+  * 🟥Effect Element IDs – **To do.**
   * Sound IDs and associated animations: https://github.com/dkfans/FXAnims/wiki/Sounds-with-IDs
 (needs some more info)
-  * What else is needed?
+  * 🟥_What else is needed?_
 * Note: These are all manually updated so may not be 100% up-to-date. For up-to-date versions it’s best to check github files directly (it’s recommended to use GitHub Desktop or to download the files if you want to look through them all):
   * Sprites:
     * https://github.com/dkfans/FXGraphics/tree/main/enginefx/sprites-32
@@ -78,10 +78,10 @@ Below is a (hopefully) comprehensive list of resources
 # Making custom graphics
 
 * Palette – The game has a strict palette - https://imgur.com/a/2cKm6dW.
-* You can use it in GIMP or other programs that let you use a palette to ensure your image looks like it should ingame.
-* Tilesets – subsection on all that with info by me and Trot. How to make, GIMP templates, palette and importing it, advice (make it darker than you’d expect, as this look is how it looks without light), you can much more easily extract and build it using Unearth now! You can also set in Unearth easily, but I can show backup way using hex editing.
-* Icons and sprites – setting up the JSONs
-* Bundling custom stuff and linking to it
+* 🟥 _You can use it in GIMP or other programs that let you use a palette to ensure your image looks like it should ingame._
+* 🟥 _Tilesets – subsection on all that with info by me and Trot. How to make, GIMP templates, palette and importing it, advice (make it darker than you’d expect, as this look is how it looks without light), you can much more easily extract and build it using Unearth now! You can also set in Unearth easily, but I can show backup way using hex editing._
+* 🟥 _Icons and sprites – setting up the JSONs_
+* 🟥 _Bundling custom stuff and linking to it_
 
 # Checking your scripts and maps
 
