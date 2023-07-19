@@ -4,8 +4,8 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	<thead>
 	  <tr>
 	  <th><br>Filepath</th>
-	  <th><br>Notes</th>
-	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>0:&nbsp;Standard</th> 
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>Notes</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>0:&nbsp;Standard</th> 
 	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>1:&nbsp;Ancient</th>
 	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>2:&nbsp;Winter</th>
 	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>3:&nbsp;Snake&nbsp;Key</th>
@@ -168,7 +168,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>brick_wall.png</td>
-		<td>One redundant tile.</td>
+		<td>One tile redundant.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/brick_wall.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/brick_wall.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/brick_wall.png"></td>
@@ -366,7 +366,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>column_wall_clobber.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/column_wall_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/column_wall_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/column_wall_clobber.png"></td>
@@ -474,7 +474,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_near_lava.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_near_lava.png"></td>
@@ -510,7 +510,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_player_marks.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_player_marks.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_player_marks.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_player_marks.png"></td>
@@ -528,7 +528,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_standard.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_standard.png"></td>
@@ -708,7 +708,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_claimed.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_claimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_claimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_claimed.png"></td>
@@ -780,7 +780,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_research.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_research.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_research.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_research.png"></td>
@@ -798,7 +798,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_scavenge.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_scavenge.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_scavenge.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_scavenge.png"></td>
@@ -816,7 +816,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_stone_clobber.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_stone_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_stone_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_stone_clobber.png"></td>
@@ -1032,7 +1032,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>player_gemstones.png</td>
-		<td>One redundant tile</td>
+		<td>One tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/player_gemstones.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/player_gemstones.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/player_gemstones.png"></td>
