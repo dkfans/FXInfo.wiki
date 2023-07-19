@@ -5,20 +5,20 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  <tr>
 	  <th>Filepath</th>
 	  <th>Notes</th>
-	  <th>0: Standard</th>
-	  <th>1: Ancient</th>
-	  <th>2: Winter</th>
-	  <th>3: Snake Key</th>
-	  <th>4: Stone Face</th>
-	  <th>5: Voluptuous</th>
-	  <th>6: Rough Ancient</th>
-	  <th>7: Skull Relief</th>
-	  <th>8: Desert Tomb</th>
-	  <th>9: Gypsum</th>
-	  <th>10: Lilac Stone</th>
-	  <th>11: Swamp Serpent</th>
-	  <th>12: Lava Cavern</th>
-	  <th>13: Laterite Cavern</th>
+	  <th>0:&nbsp;Standard</th>
+	  <th>1:&nbsp;Ancient</th>
+	  <th>2:&nbsp;Winter</th>
+	  <th>3:&nbsp;Snake&nbsp;Key</th>
+	  <th>4:&nbsp;Stone&nbsp;Face</th>
+	  <th>5:&nbsp;Voluptuous</th>
+	  <th>6:&nbsp;Rough&nbsp;Ancient</th>
+	  <th>7:&nbsp;Skull&nbsp;Relief</th>
+	  <th>8:&nbsp;Desert&nbsp;Tomb</th>
+	  <th>9:&nbsp;Gypsum</th>
+	  <th>10:&nbsp;Lilac&nbsp;Stone</th>
+	  <th>11:&nbsp;Swamp&nbsp;Serpent</th>
+	  <th>12:&nbsp;Lava&nbsp;Cavern</th>
+	  <th>13:&nbsp;Laterite&nbsp;Cavern</th>
 	  </tr>
 	</thead>
 	<tbody>
