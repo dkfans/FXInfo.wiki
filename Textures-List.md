@@ -3,22 +3,22 @@ This section covers the list of ingame textures, their location in the FXGraphic
 <table>
 	<thead>
 	  <tr>
-	  <th>Filepath</th>
-	  <th>Notes</th>
-	  <th>0:&nbsp;Standard</th> 
-	  <th>1:&nbsp;Ancient</th>
-	  <th>2:&nbsp;Winter</th>
-	  <th>3:&nbsp;Snake&nbsp;Key</th>
-	  <th>4:&nbsp;Stone&nbsp;Face</th>
-	  <th>5:&nbsp;Voluptuous</th>
-	  <th>6:&nbsp;Rough&nbsp;Ancient</th>
-	  <th>7:&nbsp;Skull&nbsp;Relief</th>
-	  <th>8:&nbsp;Desert&nbsp;Tomb</th>
-	  <th>9:&nbsp;Gypsum</th>
-	  <th>10:&nbsp;Lilac&nbsp;Stone</th>
-	  <th>11:&nbsp;Swamp&nbsp;Serpent</th>
-	  <th>12:&nbsp;Lava&nbsp;Cavern</th>
-	  <th>13:&nbsp;Laterite&nbsp;Cavern</th>
+	  <th><br>Filepath</th>
+	  <th><br>Notes</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>0:&nbsp;Standard</th> 
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>1:&nbsp;Ancient</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>2:&nbsp;Winter</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>3:&nbsp;Snake&nbsp;Key</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>4:&nbsp;Stone&nbsp;Face</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>5:&nbsp;Voluptuous</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>6:&nbsp;Rough&nbsp;Ancient</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>7:&nbsp;Skull&nbsp;Relief</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>8:&nbsp;Desert&nbsp;Tomb</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>9:&nbsp;Gypsum</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>10:&nbsp;Lilac&nbsp;Stone</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>11:&nbsp;Swamp&nbsp;Serpent</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>12:&nbsp;Lava&nbsp;Cavern</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>13:&nbsp;Laterite&nbsp;Cavern</th>
 	  </tr>
 	</thead>
 	<tbody>
@@ -132,7 +132,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>brick_near_lava.png</td>
-		<td></td>
+		<td>Right two tiles are redundant.<br>Top tile is used in standard Fortified Wall texture.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/brick_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/brick_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/brick_near_lava.png"></td>
@@ -150,7 +150,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>brick_near_water.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/brick_near_water.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/brick_near_water.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/brick_near_water.png"></td>
@@ -168,7 +168,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>brick_wall.png</td>
-		<td></td>
+		<td>One redundant tile.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/brick_wall.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/brick_wall.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/brick_wall.png"></td>
@@ -186,7 +186,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>brick_with_hole.png</td>
-		<td></td>
+		<td>Currently unused.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/brick_with_hole.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/brick_with_hole.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/brick_with_hole.png"></td>
@@ -204,7 +204,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>column_brick_gemstone.png</td>
-		<td></td>
+		<td>Bottom tile redundant.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/column_brick_gemstone.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/column_brick_gemstone.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/column_brick_gemstone.png"></td>
@@ -366,7 +366,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>column_wall_clobber.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/column_wall_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/column_wall_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/column_wall_clobber.png"></td>
@@ -474,7 +474,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_near_lava.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_near_lava.png"></td>
@@ -492,7 +492,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_near_water.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_near_water.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_near_water.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_near_water.png"></td>
@@ -510,7 +510,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_player_marks.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_player_marks.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_player_marks.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_player_marks.png"></td>
@@ -528,7 +528,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_standard.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_standard.png"></td>
@@ -546,7 +546,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>earth_tagged.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_tagged.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_tagged.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_tagged.png"></td>
@@ -618,7 +618,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>gems_standard.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/gems_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/gems_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/gems_standard.png"></td>
@@ -636,7 +636,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>gold_near_lava.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/gold_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/gold_near_lava.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/gold_near_lava.png"></td>
@@ -654,7 +654,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>gold_standard.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/gold_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/gold_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/gold_standard.png"></td>
@@ -672,7 +672,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>gold_tagged.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/gold_tagged.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/gold_tagged.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/gold_tagged.png"></td>
@@ -690,7 +690,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_barrack.png</td>
-		<td></td>
+		<td>Three redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_barrack.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_barrack.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_barrack.png"></td>
@@ -708,7 +708,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_claimed.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_claimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_claimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_claimed.png"></td>
@@ -780,7 +780,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_research.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_research.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_research.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_research.png"></td>
@@ -798,7 +798,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_scavenge.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_scavenge.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_scavenge.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_scavenge.png"></td>
@@ -816,7 +816,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_stone_clobber.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_stone_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_stone_clobber.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_stone_clobber.png"></td>
@@ -852,7 +852,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_temple.png</td>
-		<td></td>
+		<td>Three redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_temple.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_temple.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_temple.png"></td>
@@ -870,7 +870,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_torture.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_torture.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_torture.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_torture.png"></td>
@@ -888,7 +888,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_training.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_training.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_training.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_training.png"></td>
@@ -906,7 +906,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_treasury.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_treasury.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_treasury.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_treasury.png"></td>
@@ -924,7 +924,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_unclaimed.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_unclaimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_unclaimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_unclaimed.png"></td>
@@ -942,7 +942,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>lava_standard.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/lava_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/lava_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/lava_standard.png"></td>
@@ -978,7 +978,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>lightplace_temple.png</td>
-		<td></td>
+		<td>top tile unused</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/lightplace_temple.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/lightplace_temple.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/lightplace_temple.png"></td>
@@ -996,7 +996,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>pedestal_wooden.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/pedestal_wooden.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/pedestal_wooden.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/pedestal_wooden.png"></td>
@@ -1032,7 +1032,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>player_gemstones.png</td>
-		<td></td>
+		<td>One redundant tile</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/player_gemstones.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/player_gemstones.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/player_gemstones.png"></td>
@@ -1086,7 +1086,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_fence.png</td>
-		<td></td>
+		<td>right two columns redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_fence.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_fence.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_fence.png"></td>
@@ -1122,7 +1122,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_handsround.png</td>
-		<td></td>
+		<td>middle tile redundant</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_handsround.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_handsround.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_handsround.png"></td>
@@ -1176,7 +1176,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_portal1.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_portal1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_portal1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_portal1.png"></td>
@@ -1194,7 +1194,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_portal2.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_portal2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_portal2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_portal2.png"></td>
@@ -1212,7 +1212,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_portal3.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_portal3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_portal3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_portal3.png"></td>
@@ -1230,7 +1230,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_portal4.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_portal4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_portal4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_portal4.png"></td>
@@ -1284,7 +1284,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_skull.png</td>
-		<td></td>
+		<td>Four redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_skull.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_skull.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_skull.png"></td>
@@ -1302,7 +1302,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_trieye1.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_trieye1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_trieye1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_trieye1.png"></td>
@@ -1320,7 +1320,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_trieye2.png</td>
-		<td></td>
+		<td>Frames of an animation<br>Four redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_trieye2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_trieye2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_trieye2.png"></td>
@@ -1338,7 +1338,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_trieye3.png</td>
-		<td></td>
+		<td>Frames of an animation<br>Four redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_trieye3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_trieye3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_trieye3.png"></td>
@@ -1392,7 +1392,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_workshop1.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_workshop1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_workshop1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_workshop1.png"></td>
@@ -1410,7 +1410,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_workshop2.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_workshop2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_workshop2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_workshop2.png"></td>
@@ -1428,7 +1428,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_workshop3.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_workshop3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_workshop3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_workshop3.png"></td>
@@ -1446,7 +1446,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>relief_workshop4.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/relief_workshop4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/relief_workshop4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/relief_workshop4.png"></td>
@@ -1482,7 +1482,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>stone_glyphs.png</td>
-		<td></td>
+		<td>Two redundant tiles</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/stone_glyphs.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/stone_glyphs.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/stone_glyphs.png"></td>
@@ -1518,7 +1518,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>water_standard.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/water_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/water_standard.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/water_standard.png"></td>
@@ -1536,7 +1536,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>water_wavy1.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/water_wavy1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/water_wavy1.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/water_wavy1.png"></td>
@@ -1554,7 +1554,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>water_wavy2.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/water_wavy2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/water_wavy2.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/water_wavy2.png"></td>
@@ -1572,7 +1572,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>water_wavy3.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/water_wavy3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/water_wavy3.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/water_wavy3.png"></td>
@@ -1590,7 +1590,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>water_wavy4.png</td>
-		<td></td>
+		<td>Frames of an animation</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/water_wavy4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/water_wavy4.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/water_wavy4.png"></td>
