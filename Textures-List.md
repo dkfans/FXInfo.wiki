@@ -5,20 +5,20 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  <tr>
 	  <th>Filepath</th>
 	  <th>Notes</th>
-	  <th>0:&nbsp;Standard</th>
-	  <th>1:&nbsp;Ancient</th>
-	  <th>2:&nbsp;Winter</th>
-	  <th>3:&nbsp;Snake&nbsp;Key</th>
-	  <th>4:&nbsp;Stone&nbsp;Face</th>
-	  <th>5:&nbsp;Voluptuous</th>
-	  <th>6:&nbsp;Rough&nbsp;Ancient</th>
-	  <th>7:&nbsp;Skull&nbsp;Relief</th>
-	  <th>8:&nbsp;Desert&nbsp;Tomb</th>
-	  <th>9:&nbsp;Gypsum</th>
-	  <th>10:&nbsp;Lilac&nbsp;Stone</th>
-	  <th>11:&nbsp;Swamp&nbsp;Serpent</th>
-	  <th>12:&nbsp;Lava&nbsp;Cavern</th>
-	  <th>13:&nbsp;Laterite&nbsp;Cavern</th>
+	  <th style="width:200px">0:&nbsp;Standard</th> 
+	  <th style="width:200px">1:&nbsp;Ancient</th>
+	  <th style="width:200px">2:&nbsp;Winter</th>
+	  <th style="width:200px">3:&nbsp;Snake&nbsp;Key</th>
+	  <th style="width:200px">4:&nbsp;Stone&nbsp;Face</th>
+	  <th style="width:200px">5:&nbsp;Voluptuous</th>
+	  <th style="width:200px">6:&nbsp;Rough&nbsp;Ancient</th>
+	  <th style="width:200px">7:&nbsp;Skull&nbsp;Relief</th>
+	  <th style="width:200px">8:&nbsp;Desert&nbsp;Tomb</th>
+	  <th style="width:200px">9:&nbsp;Gypsum</th>
+	  <th style="width:200px">10:&nbsp;Lilac&nbsp;Stone</th>
+	  <th style="width:200px">11:&nbsp;Swamp&nbsp;Serpent</th>
+	  <th style="width:200px">12:&nbsp;Lava&nbsp;Cavern</th>
+	  <th style="width:200px">13:&nbsp;Laterite&nbsp;Cavern</th>
 	  </tr>
 	</thead>
 	<tbody>
