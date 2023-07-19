@@ -924,7 +924,7 @@ This section covers the list of ingame textures, their location in the FXGraphic
 	  </tr>
 	  <tr>
 		<td>ground_unclaimed.png</td>
-		<td>Two redundant tiles</td>
+		<td>Two redundant tiles.<br>first time is always used for Hatchery floor, second tile is always used for ground next to lava.</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/ground_unclaimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/ground_unclaimed.png"></td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/ground_unclaimed.png"></td>
