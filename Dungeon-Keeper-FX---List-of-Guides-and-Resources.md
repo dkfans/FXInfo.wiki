@@ -77,6 +77,9 @@ Below is a (hopefully) comprehensive list of resources
 
 # Making custom graphics
 
+## Custom Tilesets
+[Guide for creating custom tilesets.](https://github.com/dkfans/keeperfx/wiki/Creating-new-map-texture-packs)
+
 * Palette – The game has a strict palette - https://imgur.com/a/2cKm6dW.
 * 🟥 _You can use it in GIMP or other programs that let you use a palette to ensure your image looks like it should ingame._
 * 🟥 _Tilesets – subsection on all that with info by me and Trot. How to make, GIMP templates, palette and importing it, advice (make it darker than you’d expect, as this look is how it looks without light), you can much more easily extract and build it using Unearth now! You can also set in Unearth easily, but I can show backup way using hex editing._
