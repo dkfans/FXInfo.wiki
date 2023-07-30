@@ -1,5 +1,181 @@
 This section covers the list of ingame textures, their location in the FXGraphics folder and a visual representation for each tileset.
 
+Quick Table:
+
+<table>
+	<thead>
+	  <tr>
+<th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>0:&nbsp;Standard</th> 
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>1:&nbsp;Ancient</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>2:&nbsp;Winter</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>3:&nbsp;Snake&nbsp;Key</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>4:&nbsp;Stone&nbsp;Face</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>5:&nbsp;Voluptuous</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>6:&nbsp;Rough&nbsp;Ancient</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>7:&nbsp;Skull&nbsp;Relief</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>8:&nbsp;Desert&nbsp;Tomb</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>9:&nbsp;Gypsum</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>10:&nbsp;Lilac&nbsp;Stone</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>11:&nbsp;Swamp&nbsp;Serpent</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>12:&nbsp;Lava&nbsp;Cavern</th>
+	  <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>13:&nbsp;Laterite&nbsp;Cavern</th>
+	  </tr>
+	</thead>
+	<tbody>
+	  <tr>
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack000_01_03.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack000/earth_standard.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_00_03.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_00.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_00.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_00.gif">
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack000_01_03.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack001/earth_standard.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_01.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_01.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_01_04_05_06_07.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_01.gif">
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack002.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack002/earth_standard.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_02.png"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_02.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_02.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_02.gif"><br>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_02.gif">
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack000_01_03.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack003/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_00_03.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_03.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_03.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_03.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack004_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack004/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_04.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_01_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_04.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack004_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack005/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_05.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_01_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_05.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack004_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack006/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_06.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_01_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_06.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack004_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack007/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_00_01_03_04_05_06_07.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_01_04_05_06_07.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_07.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack008.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack008/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_08.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_08.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_08.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_08.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_08.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack009.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack009/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_09.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_09.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_09.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_09.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_09.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack010.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack010/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_10.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_10.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_10.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_10.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_10.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack011.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack011/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_11.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_11.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_11.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_11.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_11.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack012.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack012/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_12.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_12.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_12.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_12.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_12.gif">
+</td>
+
+		
+<td>
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/earth_dirty_pack013.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/pack013/earth_standard.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/ground_unclaimed_13.png"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reinforced_top_13.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/brick_wall_13.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/floortile_13.gif"><br>
+		<img src="https://raw.githubusercontent.com/dkfans/FXInfo/main/textures-32/reference_images/reliefs_13.gif">
+</td>
+</tr>
+	</tbody>
+</table>
+
+
+
+
 <table>
 	<thead>
 	  <tr>
