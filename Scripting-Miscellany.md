@@ -5,10 +5,13 @@ Here are some miscellaneous scripting resources:
 This is an updated table of all of the TUTORIAL_FLASH_BUTTON locations, along with a visual guide.
 
 ![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_1.png)
-![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_1.png)
-![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_1.png)
-![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_1.png)
-![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_1.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_2.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_3.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_4.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_5.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_6.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_7.png)
+![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_8.png)
 
 <table>
 <thead>
