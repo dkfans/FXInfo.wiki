@@ -11,6 +11,7 @@ This is an updated table of all of the TUTORIAL_FLASH_BUTTON locations, along wi
 ![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_5.png)
 ![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_6.png)
 ![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_7.png)
+<br>
 ![](https://raw.githubusercontent.com/dkfans/FXInfo/main/tutorial_flash/tut_flash_8.png)
 
 <table>
