@@ -76,6 +76,10 @@ Below is a (hopefully) comprehensive list of resources
   * Custom objects – need to modify objects.cfg. Sprites for sprites or make customs.
 
 # Making custom graphics
+##Custom Icons
+If you need greyed-out versions of icons (for when you cannot afford a room/spell or have no traps), download [qqluqq's Colour Swapper](https://keeperfx.net/workshop/item/424/colour-swapper) and use this palette as pal_out.png:
+![pal_out](https://github.com/dkfans/FXInfo/assets/100633508/780e509e-1e3e-4e30-8cc6-979d96828f86)
+
 
 ## Custom Tilesets
 [Guide for creating custom tilesets.](https://github.com/dkfans/keeperfx/wiki/Creating-new-map-texture-packs)
