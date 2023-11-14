@@ -70,7 +70,9 @@ At some point I’ll make a quick table of the key features for each, but the or
 |46|TOKING|16|4|1|4|2|1||0|201|0|SMOKE|||3| SELF_BUFF|none 0 0|
 |47|RELAXING|8|4|1|4|2|1||0|201|0|RELAX|||3||none 0 0|
 
+
 Here are the times in seconds and the fraction compared to FP
+
 
 |Instance|Name|Time (s)|FPTime (s)|FPTime/Time|ActionTime (s)|FPActionTime (s)|FPActionTime/ActionTime|ResetTime (s)|FPResetTime (s)|FPResetTime/ResetTime|ForceVisibility|
 |-|-|-|-|-|-|-|-|-|-|-|-|
