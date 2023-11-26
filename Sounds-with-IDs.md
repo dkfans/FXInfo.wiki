@@ -1,5 +1,7 @@
 This section covers the list of sound IDs, their location in the FXSound folder and a visual representation.
 
+For an up-to-date list, see https://github.com/dkfans/FXsounds/blob/main/sound/filelist.txt
+
 <table>
 	<thead>
 	<tr>
