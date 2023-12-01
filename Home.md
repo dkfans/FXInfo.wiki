@@ -13,6 +13,7 @@ This repo and wiki stores game information for use in Dungeon Keeper FX, such as
 * <a href="https://github.com/dkfans/FXInfo/wiki/Sounds-with-IDs">Sounds by ID number.</a>
 * <a href="https://github.com/dkfans/FXInfo/wiki/Textures-List">Textures List.</a>
 * <a href="https://github.com/dkfans/FXInfo/wiki/Scripting-Miscellany">Scripting Miscellany.</a>
+* <a href="https://github.com/dkfans/FXInfo/wiki/Palettes">Palettes.</a>
 
 
 
