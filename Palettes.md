@@ -54,11 +54,9 @@ Landviews (the overworld screen seen in campaigns) don't use a standard palette 
 
 # Lighting engine palette
 
-Some of the sprites used ingame are coloured in-engine to make them translucent (such as the Ghost, some effects and effect elements and ingame light sources). This uses colour 0 of the ingame palette for no light, and colours 1-48 to represent 8 shades/intensities of grey, orange/yellow, red, blue and green light:
+Some of the sprites used ingame are coloured in-engine to make them translucent (such as the Ghost, some effects and effect elements and ingame light sources). This uses colour 0 of the ingame palette for no light, and colours 1-48 to represent 8 shades/intensities of grey, orange/yellow, red, blue and green light (click on this image for a larger view):
 
-![lighting_palette_2x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png)
-
-![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
+[![lighting_palette_1x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_1x.png)](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png) ![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
 
 # Helpful palette tools
 
