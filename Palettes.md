@@ -75,3 +75,7 @@ Some useful palette reordering for player colours - top is the hero colour schem
 ![palette_numbered.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/palette_numbered.png)
 
 A version of the ingame palette above, numbered for internal use.
+
+![duplicates.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/duplicates.png)
+
+Duplicates in the ingame palette.
