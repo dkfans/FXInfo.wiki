@@ -15,7 +15,7 @@ Below is a (hopefully) comprehensive list of resources
   * Icon IDs (GUI2) and associated graphics: https://github.com/dkfans/FXAnims/wiki/Gui2-icons-with-IDs
   * Effects IDs and associated images: https://github.com/dkfans/FXAnims/wiki/Effects-with-IDs
 (only a video for now, if someone could extract the clips that’d be great)
-  * 🟥Effect Element IDs – **To do.**
+  * Effect Element IDs and associated images: https://github.com/dkfans/FXInfo/wiki/Effects-Elements-with-IDs
   * Sound IDs and associated animations: https://github.com/dkfans/FXAnims/wiki/Sounds-with-IDs
 (needs some more info)
   * 🟥What else is needed?
