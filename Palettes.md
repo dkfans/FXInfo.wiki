@@ -62,6 +62,10 @@ Some of the sprites used ingame are coloured in-engine to make them translucent 
 
 [![lighting_palette_1x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_1x.png)](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png) ![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
 
+![image](https://github.com/dkfans/FXInfo/assets/100633508/06d5a357-7bd1-4b64-a31c-958315d86ea2)
+![image](https://github.com/dkfans/FXInfo/assets/100633508/d781a558-376b-48d2-9374-7fd2358c934e)
+
+
 # Helpful palette tools
 
 [link to guide about setting up the palette with GIMP, add the palette file.]
