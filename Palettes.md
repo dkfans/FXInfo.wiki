@@ -60,10 +60,12 @@ For example, this is the palette for the beginning of the campaign (and there ar
 
 Some of the sprites used ingame are coloured in-engine to make them translucent (such as the Ghost, some effects and effect elements and ingame light sources). This uses colour 0 of the ingame palette for no light, and colours 1-48 to represent 8 shades/intensities of grey, orange/yellow, red, blue and green light (click on this image for a larger view):
 
-[![lighting_palette_1x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_1x.png)](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png) ![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
+[![lighting_palette_1x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_1x.png)](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png) ![image](https://github.com/dkfans/FXInfo/assets/100633508/d781a558-376b-48d2-9374-7fd2358c934e)
 
 ![image](https://github.com/dkfans/FXInfo/assets/100633508/06d5a357-7bd1-4b64-a31c-958315d86ea2)
-![image](https://github.com/dkfans/FXInfo/assets/100633508/d781a558-376b-48d2-9374-7fd2358c934e)
+
+![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
+
 
 
 # Helpful palette tools
