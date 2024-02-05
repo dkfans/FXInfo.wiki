@@ -58,15 +58,26 @@ For example, this is the palette for the beginning of the campaign (and there ar
 
 # Lighting engine palette
 
-Some of the sprites used ingame are coloured in-engine to make them translucent (such as the Ghost, some effects and effect elements and ingame light sources). This uses colour 0 of the ingame palette for no light, and colours 1-48 to represent 8 shades/intensities of grey, orange/yellow, red, blue and green light (click on this image for a larger view):
+Lighting engine palette
 
-[![lighting_palette_1x.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_1x.png)](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_2x.png) ![image](https://github.com/dkfans/FXInfo/assets/100633508/d781a558-376b-48d2-9374-7fd2358c934e)
+Some of the sprites used ingame are coloured in-engine to make them translucent (such as the Ghost, some effects and effect elements, and ingame light sources). The lighting palette is a slightly modified version of the main palette (avoiding duplicate colours in the palette), and uses colour 0 of the ingame palette for no light, and colours 1-48 (1-64 as of [alpha patch 3729](https://github.com/dkfans/keeperfx/pull/2862)) represent 8 shades/intensities of various colours: grey/white (for most lighting), orange/yellow (for flames), and coloured light (red, blue, green, purple, black and orange). Black light has its colours 'inverted', so it makes things darker instead of brigter.
 
-![image](https://github.com/dkfans/FXInfo/assets/100633508/06d5a357-7bd1-4b64-a31c-958315d86ea2)
+To make sprites for lighting effects, use the colours on the input palette for them to appear ingame with these colours (these are also available in [Colour Swapper](https://keeperfx.net/workshop/item/424/colour-swapper)):
 
-![lighting_palette_ingame.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/lighting_palette_ingame.png)
+ <table>
+  <tr>
+    <th>Input palette</th>
+    <th>Ingame colours</th>
+  </tr>
+  <tr>
+    <td><a href=""><img src="https://raw.githubusercontent.com/dkfans/FXInfo/65467c1555f6fd137042c0cb6d9f4a42414c902c/palettes/pal_in_for_lighting.png"></a></td>
+    <td><a href=""><img src="https://raw.githubusercontent.com/dkfans/FXInfo/65467c1555f6fd137042c0cb6d9f4a42414c902c/palettes/pal_flames_ingame.png"></a></td>
+  </tr>
+</table> 
 
+For example, these are the sprites in FXGraphics and an approximation of what they look like ingame:
 
+<img src="https://raw.githubusercontent.com/dkfans/FXInfo/47e6992dd5b903661bb49883da1718a867607ce4/palettes/heartflames_part1.gif"> &emsp; &emsp;&emsp;&emsp;<img src="https://raw.githubusercontent.com/dkfans/FXInfo/47e6992dd5b903661bb49883da1718a867607ce4/palettes/heartflames_part2.gif"> 
 
 # Helpful palette tools
 
@@ -86,6 +97,6 @@ Some useful palette reordering for player colours - top is the hero colour schem
 
 A version of the ingame palette above, numbered for internal use.
 
-![duplicates.png](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/duplicates.png)
+![duplicates.png](https://raw.githubusercontent.com/dkfans/FXInfo/a3e518e743227d4dda071ec32c1240b85b887b12/palettes/pal_dupes.png)
 
-Duplicates in the ingame palette.
+The ingame palette with duplicates split and numbered.
