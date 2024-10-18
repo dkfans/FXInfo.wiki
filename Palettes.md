@@ -81,7 +81,7 @@ For example, these are the sprites in FXGraphics and an approximation of what th
 
 # Helpful palette tools
 
-[link to guide about setting up the palette with GIMP, add the palette file.]
+Copy the [Dungeon-Keeper-256.gpl](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/Dungeon-Keeper-256.gpl) file in the folder /palettes, which you create in the folder indicated at Edit ‣ Preferences ‣ Folders ‣ Palettes. Restart GIMP to see the new palette in the list.
 
 [mention [qqluqq's Colour Swapper](https://keeperfx.net/workshop/item/424/colour-swapper)]
 
