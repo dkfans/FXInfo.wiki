@@ -99,6 +99,6 @@ A version of the ingame palette above, numbered for internal use.
 
 The ingame palette with duplicates split and numbered.
 
-# GIMP palette.
+# GIMP palette
 
 Copy the [Dungeon-Keeper-256.gpl](https://raw.githubusercontent.com/dkfans/FXInfo/main/palettes/Dungeon-Keeper-256.gpl) file in the folder/palettes, which you create in the folder indicated at Edit ‣ Preferences ‣ Folders ‣ Palettes. Restart GIMP to see the new palette in the list.
