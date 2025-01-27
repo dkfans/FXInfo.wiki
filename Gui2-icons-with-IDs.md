@@ -1,27 +1,7 @@
 This section covers the list of gui2 IDs, their location in the FXGraphics folder and a visual representation.
 
-
-
-
-
-
-
-
-
-
-
 <table>
-
-
-https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/keepower_64/digger_std.png
-
-
 <thead>
-
-
-keepower_64/digger_std.png
-
-
 <tr>
 <th>ID Number</th>
 <th>Filepath</th>
@@ -29,17 +9,7 @@ keepower_64/digger_std.png
 <th>Note</th>
 </tr>
 </thead>
-
-
-
-
-
 <tbody>
-
-
-
-
-
 <tr>
 <td>0</td>
 <td><i>null</i><br><i>null</i></td>
@@ -4942,15 +4912,5 @@ keepower_64/digger_std.png
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/keepower_32/digger_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/keepower_64/digger_dis.png"></td>
 <td>Custom for Keeper FX.</td>
 </tr>
-
 </tbody>
-
-
-
-
-
 </table>
-
-
-
-
