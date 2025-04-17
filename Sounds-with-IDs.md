@@ -2,6 +2,11 @@ This section covers the list of sound IDs, their location in the FXSound folder 
 
 For an up-to-date list, see https://github.com/dkfans/FXsounds/blob/main/sound/filelist.txt
 
+
+<audio controls>
+  <source src="https://github.com/dkfans/FXsounds/raw/main/sound/footsteps/foot1a.wav" type="audio/wav">
+</audio>
+
 <table>
 	<thead>
 	<tr>
