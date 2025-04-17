@@ -668,7 +668,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
     <td>109</td>
     <td>mentor/igame_game_campgnwin.wav</td>
     <td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_game_campgnwin.wav">File</a></td>
-    <td><i>"You are victorious! Your darkness pervades throughout the kingdom.<br>All hail the new lord of shadows!"</i></td>
+    <td><i>"You are victorious! Your darkness pervades throughout the kingdom. All hail the new lord of shadows!"</i></td>
   </tr>
   <tr>
     <td>110</td>
