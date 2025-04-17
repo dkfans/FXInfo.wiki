@@ -64,6 +64,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>8</td>
 		<td>mentor/igame_battle_attckonheart.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_battle_attckonheart.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>9</td>
@@ -93,16 +94,19 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>13</td>
 		<td>mentor/igame_battle_crtrdefends.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_battle_crtrdefends.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>14</td>
 		<td>mentor/igame_battle_crtrattacks.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_battle_crtrattacks.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>15</td>
 		<td>mentor/igame_dndn_losingrooms.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dndn_losingrooms.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>16</td>
@@ -114,21 +118,25 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>17</td>
 		<td>mentor/igame_dndn_claimenmroom.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dndn_claimenmroom.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>18</td>
 		<td>mentor/igame_dndn_claimneutroom.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dndn_claimneutroom.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>19</td>
 		<td>mentor/igame_good_lotlapproach.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_good_lotlapproach.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>20</td>
 		<td>mentor/igame_battle_friendfight.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_battle_friendfight.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>21</td>
@@ -152,21 +160,25 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>24</td>
 		<td>mentor/igame_need_moregoldstore.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moregoldstore.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>25</td>
 		<td>mentor/igame_need_morelibrary.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_morelibrary.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>26</td>
 		<td>mentor/igame_need_moreprison.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moreprison.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>27</td>
 		<td>mentor/igame_need_moretorture.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moretorture.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>28</td>
@@ -178,26 +190,31 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>29</td>
 		<td>mentor/igame_need_moreworkshp.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moreworkshp.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>30</td>
 		<td>mentor/igame_need_morescavng.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_morescavng.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>31</td>
 		<td>mentor/igame_need_moretemple.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moretemple.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>32</td>
 		<td>mentor/igame_need_moregraveyd.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_moregraveyd.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>33</td>
 		<td>mentor/igame_need_morebarrack.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_morebarrack.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>34</td>
@@ -209,6 +226,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>35</td>
 		<td>mentor/igame_need_reachgoldstore.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_reachgoldstore.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>36</td>
@@ -220,6 +238,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>37</td>
 		<td>mentor/igame_dndn_claimentrnc.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dndn_claimentrnc.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>38</td>
@@ -231,6 +250,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>39</td>
 		<td>mentor/igame_need_firstgoldstore.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_need_firstgoldstore.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>40</td>
@@ -248,31 +268,37 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>42</td>
 		<td>mentor/igame_work_resrchroom.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_work_resrchroom.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>43</td>
 		<td>mentor/igame_work_resrchpower.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_work_resrchpower.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>44</td>
 		<td>mentor/igame_work_manufcdoor.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_work_manufcdoor.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>45</td>
 		<td>mentor/igame_work_manufctrap.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_work_manufctrap.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>46</td>
 		<td>mentor/igame_work_resrchnomore.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_work_resrchnomore.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>47</td>
 		<td>mentor/igame_dngn_takenpower.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_takenpower.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>48</td>
@@ -290,6 +316,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>50</td>
 		<td>mentor/igame_dngn_stolenpower.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_stolenpower.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>51</td>
@@ -415,11 +442,13 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>71</td>
 		<td>mentor/igame_dngn_foundspecial.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_foundspecial.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>72</td>
 		<td>mentor/igame_dngn_foundpower.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_foundpower.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>73</td>
@@ -472,16 +501,19 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>81</td>
 		<td>mentor/igame_special_convhero.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_special_convhero.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>82</td>
 		<td>mentor/igame_special_crtrdoubld.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_special_crtrdoubld.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>83</td>
 		<td>mentor/igame_special_crtrincexp.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_special_crtrincexp.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>84</td>
@@ -493,6 +525,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>85</td>
 		<td>mentor/igame_special_realmfound.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_special_realmfound.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>86</td>
@@ -624,16 +657,19 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>107</td>
 		<td>mentor/igame_dngn_avatarsence.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_avatarsence.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>108</td>
 		<td>mentor/igame_dngn_avatarnobody.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_dngn_avatarnobody.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>109</td>
 		<td>mentor/igame_game_campgnwin.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_game_campgnwin.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>110</td>
@@ -707,13 +743,13 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/heroes/htaunt04.wav">File</a></td>
 		<td></td>
 	</tr>
-	<tr>
+		<tr>
 		<td>122</td>
 		<td>heroes/htaunt05.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/heroes/htaunt05.wav">File</a></td>
 		<td></td>
 	</tr>
-	<tr>
+		<tr>
 		<td>123</td>
 		<td>heroes/htaunt06.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/heroes/htaunt06.wav">File</a></td>
