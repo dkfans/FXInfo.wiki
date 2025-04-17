@@ -490,6 +490,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>79</td>
 		<td>mentor/igame_special_transfrsel.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/mentor/igame_special_transfrsel.wav">File</a></td>
+		<td></td>
 	</tr>
 	<tr>
 		<td>80</td>
