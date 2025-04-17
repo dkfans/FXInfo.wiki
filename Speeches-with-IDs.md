@@ -676,7 +676,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 		<td>110</td>
 		<td>keepers/ktaunt01.wav</td>
 		<td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/keepers/ktaunt01.wav">File</a></td>
-		<td>_"Your efforts are futile!"_</td>
+		<td><i>"Your efforts are futile!"</i></td>
 	</tr>
 	<tr>
 		<td>111</td>
