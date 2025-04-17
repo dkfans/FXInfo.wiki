@@ -4,7 +4,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
 
 <table><thead>
   <tr>
-    <th>ID Number</th>
+    <th>ID</th>
     <th>Filepath</th>
     <th>Audio</th>
     <th>Note</th>
