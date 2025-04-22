@@ -5601,28 +5601,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 	</tr>
 	<tr>
 		<td>798</td>
-		<td>magic_fogs/heartflame_yellow</td>
+		<td>magic_fogs/heartflame_red</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>799</td>
-		<td>magic_fogs/heartflame_green</td>
+		<td>magic_fogs/heartflame_blue</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>800</td>
-		<td>magic_fogs/heartflame_red</td>
+		<td>magic_fogs/heartflame_green</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>801</td>
-		<td>magic_fogs/heartflame_blue</td>
+		<td>magic_fogs/heartflame_yellow</td>
 		<td>anim0799-0802.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
