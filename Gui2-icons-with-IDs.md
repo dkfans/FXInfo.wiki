@@ -4921,7 +4921,7 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 
 KeeperFX supports custom icons, created by bundling the graphics with an associated JSON in a zip folder. Here are (some of) the custom graphics bundled with KeeperFX:
 
-[filepaths need to be updated, animations need to be made and uploaded]
+[filepaths need to be updated, icons need to be uploaded]
 
 <table><thead>
   <tr>
