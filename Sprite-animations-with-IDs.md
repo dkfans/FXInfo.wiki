@@ -6056,28 +6056,28 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 	</tr>
 	<tr>
 		<td>863</td>
-		<td>magic_fogs/roomflame_yellow</td>
+		<td>magic_fogs/roomflame_red</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>864</td>
-		<td>magic_fogs/roomflame_green</td>
+		<td>magic_fogs/roomflame_blue</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>865</td>
-		<td>magic_fogs/roomflame_red</td>
+		<td>magic_fogs/roomflame_green</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>866</td>
-		<td>magic_fogs/roomflame_blue</td>
+		<td>magic_fogs/roomflame_yellow</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
