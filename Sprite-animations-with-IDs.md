@@ -6912,6 +6912,8 @@ Some of these graphics are coloured in-engine using the <a href="https://github.
 
 KeeperFX supports custom animations, created by bundling the graphics with an associated JSON in a zip folder. Here are (some of) the custom graphics bundled with KeeperFX:
 
+[filepaths need to be updated, animations need to be made and uploaded]
+
 <table><thead>
   <tr>
     <th>ID Name</th>
