@@ -1,5 +1,7 @@
 This section covers the list of gui2 IDs, their location in the FXGraphics folder and a visual representation.
 
+# Numbered Icons
+
 <table>
 <thead>
 <tr>
@@ -4914,3 +4916,175 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 </tr>
 </tbody>
 </table>
+
+# Custom Icons
+
+KeeperFX supports custom icons, created by bundling the graphics with an associated JSON in a zip folder. Here are (some of) the custom graphics bundled with KeeperFX:
+
+[filepaths need to be updated, animations need to be made and uploaded]
+
+<table><thead>
+  <tr>
+    <th>ID Name</th>
+    <th>Containing Folder</th>
+    <th>File Path</th>
+    <th>Image</th>
+    <th>Note</th>
+  </tr></thead>
+<tbody>
+  <tr>
+    <td>MAIDEN_PORTRAIT</td>
+    <td>maiden.zip</td>
+    <td>maiden/icons/maiden_portrait.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MAIDEN_ICON</td>
+    <td>maiden.zip</td>
+    <td>maiden/icons/maiden_icon.png<br>maiden/icons/maiden_icon_small.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SPIDERLING_PORTRAIT</td>
+    <td>maiden.zip</td>
+    <td>spiderling/icons/spiderling_portrait.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SPIDERLING_ICON</td>
+    <td>maiden.zip</td>
+    <td>spiderling/icons/spiderling_icon.png<br>spiderling/icons/spiderling_icon_small.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SPIDERLING_SPELL</td>
+    <td>maiden.zip</td>
+    <td>spiderling/icons/spiderling_spell_st.png<br>spiderling/icons/spiderling_spell_dis.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TIME_MAGE_PORTRAIT</td>
+    <td>time_mage.zip</td>
+    <td>icons/creatr_portrt_tmage.png </td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TIME_MAGE_ICON</td>
+    <td>time_mage.zip</td>
+    <td>icons/tmage_std.png<br>icons/tmage_std_small.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SECRET_DOOR_BIG</td>
+    <td>trapsdoors.zip</td>
+    <td>secret_door/door_pers_secret_std_6<br>secret_door/door_pers_secret_dis_6</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SECRET_DOOR_SMALL</td>
+    <td>trapsdoors.zip</td>
+    <td>secret_door/door_secret_std_6<br>secret_door/door_secret_dis_6</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SECRET_DOOR_CURSOR</td>
+    <td>trapsdoors.zip</td>
+    <td>secret_door/tileptr_door_secret.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MIDAS_DOOR_BIG</td>
+    <td>trapsdoors.zip</td>
+    <td>midas_door/door_pers_midas_std_6<br>midas_door/door_pers_midas_dis_6</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MIDAS_DOOR_SMALL</td>
+    <td>trapsdoors.zip</td>
+    <td>midas_door/door_midas_std_6<br>midas_door/door_midas_dis_6</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>MIDAS_DOOR_CURSOR</td>
+    <td>trapsdoors.zip</td>
+    <td>midas_door/tileptr_door_midas.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TNT_CURSOR</td>
+    <td>trapsdoors.zip</td>
+    <td>boom_barrel/tnt_place.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TNT64</td>
+    <td>trapsdoors.zip</td>
+    <td>boom_barrel/tnt64std.png<br>boom_barrel/tnt64dis.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TNT32</td>
+    <td>trapsdoors.zip</td>
+    <td>boom_barrel/tnt32std.png<br>boom_barrel/tnt32dis.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>TNT16</td>
+    <td>trapsdoors.zip</td>
+    <td>boom_barrel/tnt16std.png<br>boom_barrel/tnt16dis.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>DRUID_PORTRAIT</td>
+    <td>druid.zip</td>
+    <td>druid/icons/creatr_portrt.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>DRUID_ICON</td>
+    <td>druid.zip</td>
+    <td>druid/icons/icon_std.png<br>druid/icons/icon_std_small.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BIRD_PORTRAIT</td>
+    <td>druid.zip</td>
+    <td>bird/icons/bird_portrait.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BIRD_ICON</td>
+    <td>druid.zip</td>
+    <td>bird/icons/bird_icon.png<br>bird/icons/bird_icon_small.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BIRD_SPELL</td>
+    <td>druid.zip</td>
+    <td>bird/icons/bird_spell_std.png<br>bird/icons/bird_spell_dis.png</td>
+    <td></td>
+    <td></td>
+  </tr>
+</tbody></table>
+</tbody></table>
