@@ -7682,49 +7682,49 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
     <td>colored_sprites.zip</td>
     <td>claimpuff_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CLAIMPUFF_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>claimpuff_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CLAIMPUFF_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>claimpuff_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CLAIMPUFF_WHITE</td>
     <td>colored_sprites.zip</td>
     <td>claimpuff_white</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CREATEIMP_SPANGLE_BLACK</td>
     <td>colored_sprites.zip</td>
     <td>createimp_spangle_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CREATEIMP_SPANGLE_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>createimp_spangle_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CREATEIMP_SPANGLE_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>createimp_spangle_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>CTA_BLACK_ACTIVATE</td>
@@ -7843,105 +7843,105 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
     <td>colored_sprites.zip</td>
     <td>heartflame_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>HEARTFLAME_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>heartflame_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>HEARTFLAME_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>heartflame_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>HEARTFLAME_WHITE</td>
     <td>colored_sprites.zip</td>
     <td>heartflame_white</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>ROOMFLAME_BLACK</td>
     <td>colored_sprites.zip</td>
     <td>roomflame_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>ROOMFLAME_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>roomflame_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>ROOMFLAME_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>roomflame_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>ROOMFLAME_WHITE</td>
     <td>colored_sprites.zip</td>
     <td>roomflame_white</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SIGHT_SPARKLE_BLACK</td>
     <td>colored_sprites.zip</td>
     <td>sight_sparkle_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SIGHT_SPARKLE_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>sight_sparkle_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SIGHT_SPARKLE_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>sight_sparkle_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SIGHT_SPARKLE_WHITE</td>
     <td>colored_sprites.zip</td>
     <td>sight_sparkle_white</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SPARKS_BLACK</td>
     <td>colored_sprites.zip</td>
     <td>sparks_black</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SPARKS_ORANGE</td>
     <td>colored_sprites.zip</td>
     <td>sparks_orange</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
   <tr>
     <td>SPARKS_PURPLE</td>
     <td>colored_sprites.zip</td>
     <td>sparks_purple</td>
     <td></td>
-    <td></td>
+    <td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
   </tr>
 </tbody></table>
 
