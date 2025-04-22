@@ -830,7 +830,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sparks_white</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>117</td>
@@ -844,14 +844,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sparks_blue</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>119</td>
 		<td>magic_fogs/sparks_green</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>120</td>
@@ -5597,42 +5597,42 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/temple_spangle</td>
 		<td>anim0798.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0798.gif"></td>
-		<td>Image is offset to the left so does not align properly.<br>This may be corrected in the future.</td>
+		<td>Image is offset to the left so does not align properly.<br>[Has now been corrected.]</td>
 	</tr>
 	<tr>
 		<td>798</td>
 		<td>magic_fogs/heartflame_red</td>
 		<td>anim0799-0802.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/2954ec7b05dfaabfd714549ed5e9c3d51936c8da/sprites-32/Animations_ids/customs/anim799.gif"></td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>799</td>
 		<td>magic_fogs/heartflame_blue</td>
 		<td>anim0799-0802.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/2954ec7b05dfaabfd714549ed5e9c3d51936c8da/sprites-32/Animations_ids/customs/anim800.gif"></td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>800</td>
 		<td>magic_fogs/heartflame_green</td>
 		<td>anim0799-0802.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td></td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/2954ec7b05dfaabfd714549ed5e9c3d51936c8da/sprites-32/Animations_ids/customs/anim801.gif"></td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>801</td>
 		<td>magic_fogs/heartflame_yellow</td>
 		<td>anim0799-0802.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0799-0802.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXInfo/2954ec7b05dfaabfd714549ed5e9c3d51936c8da/sprites-32/Animations_ids/customs/anim802.gif"></td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>802</td>
 		<td>magic_fogs/healing_heart_effect</td>
 		<td>anim0803.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0803.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>803</td>
@@ -5779,14 +5779,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/glow_effect</td>
 		<td>anim0824.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0824.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>824</td>
 		<td>magic_fogs/glow_shrink</td>
 		<td>anim0825.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0825.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>825</td>
@@ -5968,7 +5968,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_protect</td>
 		<td>anim0851.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0851.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>851</td>
@@ -5982,14 +5982,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sight_sparkle_red</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>853</td>
 		<td>magic_fogs/sight_sparkle_blue</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>854</td>
@@ -6003,21 +6003,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/sight_sparkle_yellow</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>856</td>
 		<td>magic_fogs/createimp_spangle_red</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>857</td>
 		<td>magic_fogs/createimp_spangle_blue</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>858</td>
@@ -6031,14 +6031,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/createimp_spangle_yellow</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>860</td>
 		<td>magic_fogs/createimp_spangle_white</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>861</td>
@@ -6059,14 +6059,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/roomflame_red</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>864</td>
 		<td>magic_fogs/roomflame_blue</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>865</td>
@@ -6080,7 +6080,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/roomflame_yellow</td>
 		<td>anim0864-0867.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0864-0867.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>867</td>
@@ -6430,21 +6430,21 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_teleport</td>
 		<td>anim0917.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0917.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>917</td>
 		<td>magic_shine/magic_shine_glow</td>
 		<td>anim0918.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0918.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>918</td>
 		<td>magic_shine/magic_shine_rebound</td>
 		<td>anim0919.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0919.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>919</td>
@@ -6766,7 +6766,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_shine/magic_shine_lightning1</td>
 		<td>anim0965.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0965.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>965</td>
@@ -6780,14 +6780,14 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/claimpuff_yellow</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>967</td>
 		<td>magic_fogs/claimpuff_green</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>968</td>
@@ -6801,7 +6801,7 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 		<td>magic_fogs/claimpuff_blue</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+		<td>[Coloured in-engine normally](https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette),<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>970</td>
