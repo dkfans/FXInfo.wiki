@@ -4,6 +4,8 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 
 Some of these graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>. When using these graphics for custom objects, you will need to set `TransparencyFlags = 3` otherwise it will look like the raw graphics below.
 
+# Numbered Animations
+
 <table>
 	<thead>
 	<tr>
@@ -6905,3 +6907,8 @@ Some of these graphics are coloured in-engine using the <a href="https://github.
 	</tr>
 	</tbody>
 </table>
+
+# Custom Animations
+
+KeeperFX supports custom animations, created by bundling the graphics with an associated JSON in a zip folder. Here are (some of) the custom graphics bundled with KeeperFX:
+
