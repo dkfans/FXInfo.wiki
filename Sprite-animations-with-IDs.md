@@ -5979,56 +5979,56 @@ Animation IDs start from 0. For any animations with a first- and third-person vi
 	</tr>
 	<tr>
 		<td>852</td>
-		<td>magic_fogs/sight_sparkle_yellow</td>
+		<td>magic_fogs/sight_sparkle_red</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>853</td>
-		<td>magic_fogs/sight_sparkle_green</td>
-		<td>anim0853-0856.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
-	</tr>
-	<tr>
-		<td>854</td>
-		<td>magic_fogs/sight_sparkle_red</td>
-		<td>anim0853-0856.gif</td>
-		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
-		<td></td>
-	</tr>
-	<tr>
-		<td>855</td>
 		<td>magic_fogs/sight_sparkle_blue</td>
 		<td>anim0853-0856.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
+		<td>854</td>
+		<td>magic_fogs/sight_sparkle_green</td>
+		<td>anim0853-0856.gif</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td>855</td>
+		<td>magic_fogs/sight_sparkle_yellow</td>
+		<td>anim0853-0856.gif</td>
+		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0853-0856.gif"></td>
+		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
+	</tr>
+	<tr>
 		<td>856</td>
-		<td>magic_fogs/createimp_spangle_yellow</td>
+		<td>magic_fogs/createimp_spangle_red</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>857</td>
-		<td>magic_fogs/createimp_spangle_green</td>
+		<td>magic_fogs/createimp_spangle_blue</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
 	</tr>
 	<tr>
 		<td>858</td>
-		<td>magic_fogs/createimp_spangle_red</td>
+		<td>magic_fogs/createimp_spangle_green</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>859</td>
-		<td>magic_fogs/createimp_spangle_blue</td>
+		<td>magic_fogs/createimp_spangle_yellow</td>
 		<td>anim0857-0861.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0857-0861.gif"></td>
 		<td>Coloured in-engine normally,<br>so generated effect will look uncoloured.</td>
