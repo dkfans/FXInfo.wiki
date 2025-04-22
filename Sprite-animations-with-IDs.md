@@ -7087,14 +7087,14 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
     <td>creatures.zip</td>
     <td>orc/eatchicken_fp/<br>orc/eatchicken_td/</td>
     <td></td>
-    <td></td>
+    <td>Custom Orc eating animation (previously, the Orc used its Celebrate animation).</td>
   </tr>
   <tr>
     <td>AVATAR_TORTURE</td>
     <td>creatures.zip</td>
     <td>avatar/torture_fp/<br>avatar/torture_td/</td>
     <td></td>
-    <td></td>
+    <td>Avatar torture animation (previously, the Avatar used the generic torture animation).</td>
   </tr>
   <tr>
     <td>POTION_RED</td>
@@ -7134,9 +7134,9 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
   <tr>
     <td>BANNER_NR</td>
     <td>decorative_objects.zip</td>
+    <td>banner/bannerfpfront.png</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Non-rotating version.</td>
   </tr>
   <tr>
     <td>WIND_BANNER</td>
@@ -7150,7 +7150,7 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
     <td>decorative_objects.zip</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td>Non-rotating version.</td>
   </tr>
   <tr>
     <td>WHITE_FLAG</td>
@@ -7164,7 +7164,7 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
     <td>decorative_objects.zip</td>
     <td>goldenarmor/FPrff_000<br>goldenarmor/TDrff_000</td>
     <td></td>
-    <td></td>
+    <td>Non-rotating version.</td>
   </tr>
   <tr>
     <td>GOLDEN_ARMOR</td>
@@ -7428,9 +7428,9 @@ KeeperFX supports custom animations, created by bundling the graphics with an as
   <tr>
     <td>TRAP_GREENPEACH</td>
     <td>trapsdoors.zip</td>
+    <td>dkrecolour/frontview_green/<br>dkrecolour/topview_green/<br>dkrecolour/frontview_peach/<br>dkrecolour/topview_peach/</td>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>Alternates between green and peach.</td>
   </tr>
   <tr>
     <td>BOOM_BARREL</td>
