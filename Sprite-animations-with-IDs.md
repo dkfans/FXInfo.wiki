@@ -838,21 +838,21 @@ Some of these graphics are coloured in-engine using the <a href="https://github.
 	</tr>
 	<tr>
 		<td>117</td>
-		<td>magic_fogs/sparks_red</td>
+		<td>magic_fogs/sparks_green</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>118</td>
-		<td>magic_fogs/sparks_blue</td>
+		<td>magic_fogs/sparks_red</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
 		<td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
 	</tr>
 	<tr>
 		<td>119</td>
-		<td>magic_fogs/sparks_green</td>
+		<td>magic_fogs/sparks_blue</td>
 		<td>anim0117-0120.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0117-0120.gif"></td>
 		<td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
@@ -6781,28 +6781,28 @@ Some of these graphics are coloured in-engine using the <a href="https://github.
 	</tr>
 	<tr>
 		<td>966</td>
-		<td>magic_fogs/claimpuff_yellow</td>
+		<td>magic_fogs/claimpuff_red</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
 		<td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
 	</tr>
 	<tr>
 		<td>967</td>
-		<td>magic_fogs/claimpuff_green</td>
+		<td>magic_fogs/claimpuff_blue</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
 		<td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
 	</tr>
 	<tr>
 		<td>968</td>
-		<td>magic_fogs/claimpuff_red</td>
+		<td>magic_fogs/claimpuff_green</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
 		<td></td>
 	</tr>
 	<tr>
 		<td>969</td>
-		<td>magic_fogs/claimpuff_blue</td>
+		<td>magic_fogs/claimpuff_yellow</td>
 		<td>anim0967-0970.gif</td>
 		<td><img src="https://raw.githubusercontent.com/dkfans/FXAnims/main/sprites-32/Animations_ids/anim0967-0970.gif"></td>
 		<td>These graphics are coloured in-engine using the <a href="https://github.com/dkfans/FXInfo/wiki/Palettes#lighting-engine-palette">lighting palette</a>.</td>
