@@ -4670,15 +4670,15 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 </tr>
 <tr>
 <td>776</td>
-<td>message_32/rpanel_msg_exclam2_act.png<br>message_64/rpanel_msg_exclam2_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam2_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam2_act.png"></td>
-<td>Custom for Keeper FX.</td>
+<td>placefiller16.png<br>placefiller32.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/placefiller32.png"></td>
+<td>Placefiller.</td>
 </tr>
 <tr>
 <td>777</td>
-<td>message_32/rpanel_msg_exclam2_std.png<br>message_64/rpanel_msg_exclam2_std.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam2_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam2_std.png"></td>
-<td>Custom for Keeper FX.</td>
+<td>placefiller16.png<br>placefiller32.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/placefiller16.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/placefiller32.png"></td>
+<td>Placefiller.</td>
 </tr>
 <tr>
 <td>778</td>
@@ -4914,6 +4914,129 @@ This section covers the list of gui2 IDs, their location in the FXGraphics folde
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/keepower_32/digger_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/keepower_64/digger_dis.png"></td>
 <td>Custom for Keeper FX.</td>
 </tr>
+
+<tr>
+<td>817</td>
+<td>crspell_32/fear_std.png<br>crspell_64/fear_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_32/fear_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_64/fear_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>818</td>
+<td>crspell_32/fear_dis.png<br>crspell_64/fear_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_32/fear_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_64/fear_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>819</td>
+<td>crspell_16/fear_std.png<br>crspell_32/fear_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/fear_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/fear_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>820</td>
+<td>crspell_16/fear_dis.png<br>crspell_32/fear_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/fear_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/fear_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>821</td>
+<td>crspell_16/melee_debuff/chicken_melee_std.png<br>crspell_32/melee_debuff/chicken_melee_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/chicken_melee_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/chicken_melee_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>822</td>
+<td>crspell_16/melee_debuff/chicken_melee_dis.png<br>crspell_32/melee_debuff/chicken_melee_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/chicken_melee_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/chicken_melee_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>823</td>
+<td>crspell_16/melee_debuff/disease_melee_std.png<br>crspell_32/melee_debuff/disease_melee_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/disease_melee_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/disease_melee_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>824</td>
+<td>crspell_16/melee_debuff/disease_melee_dis.png<br>crspell_32/melee_debuff/disease_melee_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/disease_melee_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/disease_melee_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>825</td>
+<td>crspell_16/melee_debuff/freeze_melee_std.png<br>crspell_32/melee_debuff/freeze_melee_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/freeze_melee_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/freeze_melee_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>826</td>
+<td>crspell_16/melee_debuff/freeze_melee_dis.png<br>crspell_32/melee_debuff/freeze_melee_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/freeze_melee_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/freeze_melee_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>827</td>
+<td>crspell_16/melee_debuff/slowdn_melee_std.png<br>crspell_32/melee_debuff/slowdn_melee_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/slowdn_melee_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/slowdn_melee_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>828</td>
+<td>crspell_16/melee_debuff/slowdn_melee_dis.png<br>crspell_32/melee_debuff/slowdn_melee_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/crspell_16/melee_debuff/slowdn_melee_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/crspell_32/melee_debuff/slowdn_melee_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>829</td>
+<td>room_32/heart_std.png<br>room_64/heart_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/room_32/heart_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/room_64/heart_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>830</td>
+<td>room_32/heart_dis.png<br>room_64/heart_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/room_32/heart_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/room_64/heart_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>831</td>
+<td>room_16/heart_std.png<br>room_32/heart_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/room_16/heart_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/room_32/heart_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>832</td>
+<td>room_16/heart_dis.png<br>room_32/heart_dis.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/room_16/heart_dis.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/room_32/heart_dis.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>833</td>
+<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>834</td>
+<td>message_32/rpanel_msg_exclam2_std.png<br>message_64/rpanel_msg_exclam2_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam2_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam2_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+<tr>
+<td>835</td>
+<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
+<td>Custom for Keeper FX. Duplicate for flashing.</td>
+</tr>
+<tr>
+<td>836</td>
+<td>message_32/rpanel_msg_exclam2r_std.png<br>message_64/rpanel_msg_exclam2r_std.png</td>
+<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam2r_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam2r_std.png"></td>
+<td>Custom for Keeper FX.</td>
+</tr>
+
+
 </tbody>
 </table>
 
