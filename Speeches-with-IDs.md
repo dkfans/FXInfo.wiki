@@ -716,7 +716,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
     <td>117</td>
     <td>keepers/ktaunt08.wav</td>
     <td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/keepers/ktaunt08.wav">File</a></td>
-    <td><i>"Ho ho ho ho!"</i></td>
+    <td><i>"Pah ha ha ha ha ha!"</i></td>
   </tr>
   <tr>
     <td>118</td>
@@ -734,7 +734,7 @@ For an up-to-date list, see https://github.com/dkfans/FXSounds/blob/main/speech_
     <td>120</td>
     <td>heroes/htaunt03.wav</td>
     <td><a href="https://github.com/dkfans/FXSounds/raw/refs/heads/main/speech_eng/heroes/htaunt03.wav">File</a></td>
-    <td><i>"We shall send you back to the pits, vile one!"</i></td>
+    <td><i>"We shall shoo you back to the pits, foul one!"</i></td>
   </tr>
   <tr>
     <td>121</td>
