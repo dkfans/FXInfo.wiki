@@ -1,4 +1,4 @@
-This section covers the [list of Icon IDs](https://github.com/dkfans/FXGraphics/blob/main/menufx/gui2-32/filelist_gui2.txt) from the `gui2` folder, their location in the [FXGraphics folder](https://github.com/dkfans/FXGraphics/tree/main/menufx/gui2-32) and a visual representation.
+This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXGraphics/blob/main/menufx/gui2-32/filelist_gui2.txt), [gui-64](https://github.com/dkfans/FXGraphics/blob/main/menufx/gui2-64/filelist_gui2.txt)) from the `gui2` folder, their location in the FXGraphics folder ([gui-32](https://github.com/dkfans/FXGraphics/tree/main/menufx/gui2-32), [gui-32](https://github.com/dkfans/FXGraphics/tree/main/menufx/gui2-32)) and a visual representation.
 
 # Numbered Icons
 
