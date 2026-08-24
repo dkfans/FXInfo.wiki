@@ -5122,22 +5122,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>851</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>852</td>
 <td>message_32/colored/rpanel_msg_exclam_green_std.png<br>message_64/colored/rpanel_msg_exclam_green_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_exclam_green_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_exclam_green_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>853</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>854</td>
@@ -5146,22 +5134,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>855</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>856</td>
 <td>message_32/colored/rpanel_msg_exclam_orange_std.png<br>message_64/colored/rpanel_msg_exclam_orange_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_exclam_orange_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_exclam_orange_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>857</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>858</td>
@@ -5170,22 +5146,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>859</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>860</td>
 <td>message_32/colored/rpanel_msg_exclam_purple_std.png<br>message_64/colored/rpanel_msg_exclam_purple_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_exclam_purple_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_exclam_purple_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>861</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>862</td>
@@ -5194,33 +5158,15 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>863</td>
-<td>message_32/rpanel_msg_exclam_act.png<br>message_64/rpanel_msg_exclam_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_exclam_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_exclam_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>864</td>
 <td>message_32/colored/rpanel_msg_exclam_yellow_std.png<br>message_64/colored/rpanel_msg_exclam_yellow_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_exclam_yellow_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_exclam_yellow_std.png"></td>
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>865</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>866</td>
 <td>message_32/rpanel_msg_inforb_std.png<br>message_64/rpanel_msg_inforb_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_std.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
-<td>867</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
 <td>Duplicate for flashing.</td>
 </tr>
 <tr>
@@ -5230,22 +5176,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>869</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>870</td>
 <td>message_32/colored/rpanel_msg_info_brown_std.png<br>message_64/colored/rpanel_msg_info_brown_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_brown_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_brown_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>871</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>872</td>
@@ -5254,22 +5188,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>873</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>874</td>
 <td>message_32/colored/rpanel_msg_info_green_std.png<br>message_64/colored/rpanel_msg_info_green_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_green_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_green_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>875</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>876</td>
@@ -5278,22 +5200,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>877</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>878</td>
 <td>message_32/colored/rpanel_msg_info_grey_std.png<br>message_64/colored/rpanel_msg_info_grey_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_grey_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_grey_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>879</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>880</td>
@@ -5302,22 +5212,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>881</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>882</td>
 <td>message_32/colored/rpanel_msg_info_orange_std.png<br>message_64/colored/rpanel_msg_info_orange_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_orange_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_orange_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>883</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>884</td>
@@ -5326,22 +5224,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>885</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>886</td>
 <td>message_32/colored/rpanel_msg_info_purple_std.png<br>message_64/colored/rpanel_msg_info_purple_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_purple_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_purple_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>887</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>888</td>
@@ -5350,22 +5236,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>889</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>890</td>
 <td>message_32/colored/rpanel_msg_info_red_std.png<br>message_64/colored/rpanel_msg_info_red_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_red_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_red_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>891</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>892</td>
@@ -5374,34 +5248,16 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>893</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>894</td>
 <td>message_32/colored/rpanel_msg_info_white_std.png<br>message_64/colored/rpanel_msg_info_white_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_white_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_white_std.png"></td>
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>895</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>896</td>
 <td>message_32/colored/rpanel_msg_info_white_act.png<br>message_64/colored/rpanel_msg_info_white_act.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_info_white_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_info_white_act.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>897</td>
-<td>message_32/rpanel_msg_inforb_act.png<br>message_64/rpanel_msg_inforb_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_inforb_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_inforb_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>898</td>
@@ -5434,22 +5290,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>903</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>904</td>
 <td>message_32/colored/rpanel_msg_questn_brown_std.png<br>message_64/colored/rpanel_msg_questn_brown_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_questn_brown_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_questn_brown_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>905</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>906</td>
@@ -5458,22 +5302,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>907</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>908</td>
 <td>message_32/colored/rpanel_msg_questn_grey_std.png<br>message_64/colored/rpanel_msg_questn_grey_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_questn_grey_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_questn_grey_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>909</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>910</td>
@@ -5482,22 +5314,10 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>911</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>912</td>
 <td>message_32/colored/rpanel_msg_questn_purple_std.png<br>message_64/colored/rpanel_msg_questn_purple_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_questn_purple_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_questn_purple_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>913</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr>
 <tr>
 <td>914</td>
@@ -5506,34 +5326,16 @@ This section covers the list of Icon IDs ([gui-32](https://github.com/dkfans/FXG
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>915</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>916</td>
 <td>message_32/colored/rpanel_msg_questn_white_std.png<br>message_64/colored/rpanel_msg_questn_white_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_questn_white_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_questn_white_std.png"></td>
 <td>Custom for Keeper FX.</td>
 </tr>
 <tr>
-<td>917</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
-</tr>
-<tr>
 <td>918</td>
 <td>message_32/colored/rpanel_msg_questn_yellow_std.png<br>message_64/colored/rpanel_msg_questn_yellow_std.png</td>
 <td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/colored/rpanel_msg_questn_yellow_std.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/colored/rpanel_msg_questn_yellow_std.png"></td>
 <td>Custom for Keeper FX.</td>
-</tr>
-<tr>
-<td>919</td>
-<td>message_32/rpanel_msg_questn_act.png<br>message_64/rpanel_msg_questn_act.png</td>
-<td><img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-32/message_32/rpanel_msg_questn_act.png"> <img src="https://raw.githubusercontent.com/dkfans/FXGraphics/refs/heads/main/menufx/gui2-64/message_64/rpanel_msg_questn_act.png"></td>
-<td>Duplicate for flashing.</td>
 </tr></tbody></table>
 
 
